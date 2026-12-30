@@ -28,14 +28,14 @@ Con el changelog completo hasta la 2.1.358 (24 de diciembre de 2026):
 Necesitas Node.js 20 o superior. No está en npm:
 
 ```sh
-npx github:marcuspv-desing/specter-regresiones 2.1.340
+npx github:marcuspv-desing/specter-regreciones 2.1.340
 ```
 
 O desde una copia del repositorio:
 
 ```sh
-git clone https://github.com/marcuspv-desing/specter-regresiones
-node specter-regresiones/bin/specter-regresiones.js 2.1.340
+git clone https://github.com/marcuspv-desing/specter-regreciones
+node specter-regreciones/bin/specter-regresiones.js 2.1.340
 ```
 
 ## Ejemplo
@@ -105,7 +105,7 @@ Detrás de un proxy, `--en-linea` necesita `NODE_USE_ENV_PROXY=1` (Node.js 22.21
 ## Skill para Claude Code
 
 ```sh
-claude plugin marketplace add marcuspv-desing/specter-regresiones
+claude plugin marketplace add marcuspv-desing/specter-regreciones
 claude plugin install specter-regresiones@specter-regresiones
 ```
 

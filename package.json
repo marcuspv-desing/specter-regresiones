@@ -12,6 +12,6 @@
     "datos": "node estudio/extraer.js",
     "estudio": "node estudio/medir.js && node estudio/regla.js"
   },
-  "repository": { "type": "git", "url": "git+https://github.com/marcuspv-desing/specter-regresiones.git" },
+  "repository": { "type": "git", "url": "git+https://github.com/marcuspv-desing/specter-regreciones.git" },
   "license": "MIT"
 }
