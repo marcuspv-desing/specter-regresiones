@@ -1,1 +1,17 @@
-{"type":"module"}
+{
+  "name": "specter-regresiones",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Qué regresiones declaradas afectan a tu versión de Claude Code y cuánto tardan en arreglarse. Por Specter Control.",
+  "type": "module",
+  "bin": { "specter-regresiones": "bin/specter-regresiones.js" },
+  "files": ["bin", "src", "datos"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "datos": "node estudio/extraer.js",
+    "estudio": "node estudio/medir.js && node estudio/regla.js"
+  },
+  "repository": { "type": "git", "url": "git+https://github.com/marcuspv-desing/specter-regresiones.git" },
+  "license": "MIT"
+}

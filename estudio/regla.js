@@ -1,10 +1,10 @@
 // Comprueba si alguna forma de esperar mejora a "actualiza siempre". Sigue estudio/metodo-regla.md.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { cargar } from '../src/datos.js';
+import { DIA, madura as laRegla } from '../src/regla.js';
 import { comparar } from '../src/version.js';
 import { agrupar, intervalo, redondo } from './estadistica.js';
 
-const DIA = 86_400_000;
 const ESPERAS = [0, 1, 2, 3, 5, 7, 10, 14];
 const datos = cargar();
 const versiones = datos.versiones.filter((v) => v.fecha).map((v, i) => ({ ...v, i, t: Date.parse(v.fecha) }));
@@ -14,18 +14,11 @@ const regresiones = datos.regresiones.filter((r) => r.origen)
     desde: versiones.find((v) => comparar(v.version, r.origen) >= 0).i, hasta: porNombre.get(r.arreglo).i, conocida: porNombre.get(r.arreglo).t }));
 
 const afecta = (r, v) => r.desde <= v.i && v.i < r.hasta;
-const conocidas = (v, t) => regresiones.reduce((n, r) => n + (r.conocida <= t && afecta(r, v) ? 1 : 0), 0);
-
-function madura(actual, t, espera) {
-  let mejor = null;
-  let menos = Infinity;
-  for (const v of versiones) {
-    if (v.i < actual.i || (v.i !== actual.i && v.t > t - espera * DIA)) continue;
-    const n = conocidas(v, t);
-    if (n <= menos) [mejor, menos] = [v, n];
-  }
-  return mejor;
-}
+const conocidas = (v, t) => regresiones.filter((r) => r.conocida <= t && afecta(r, v)).length;
+// La misma función que usa la CLI.
+const madura = (actual, t, espera) => porNombre.get(laRegla(datos, actual.version, t, espera).version);
+// Control: esperar lo mismo sin mirar qué versiones tienen regresiones.
+const soloEsperar = (actual, t, espera) => versiones.filter((v) => v.t <= t - espera * DIA && v.i > actual.i).at(-1) ?? actual;
 
 const candidatas = [
   ...ESPERAS.map((n) => ({ nombre: `madura-${n}`, elegir: (a, t) => madura(a, t, n) })),
@@ -68,10 +61,10 @@ const visiblesEntrena = regresiones.filter((r) => r.conocida < Date.parse('2026-
 const entrena = candidatas.map((c) => ({ regla: c.nombre, ...evaluar(caminos.get(c.nombre), ENTRENA, visiblesEntrena) }));
 const elegida = entrena.filter((e) => e.retrasoDias <= 14).sort((x, y) => x.exposicion - y.exposicion || x.retrasoDias - y.retrasoDias)[0].regla;
 
-function comparacion(periodo) {
-  const [siempre, regla] = ['madura-0', elegida].map((n) => evaluar(caminos.get(n), periodo, regresiones));
+function comparacion(periodo, nombre = elegida) {
+  const [siempre, regla] = ['madura-0', nombre].map((n) => evaluar(caminos.get(n), periodo, regresiones));
   const dias = (n) => caminos.get(n).filter((d) => d.t >= periodo[0] && d.t <= periodo[1]);
-  const [ds, dr] = [dias('madura-0'), dias(elegida)];
+  const [ds, dr] = [dias('madura-0'), dias(nombre)];
   const aporte = regresiones.map((r) => ({ origen: r.origen, d: (dr.filter((x) => afecta(r, x.v)).length - ds.filter((x) => afecta(r, x.v)).length) / ds.length, toca: [...dr, ...ds].some((x) => afecta(r, x.v)) })).filter((x) => x.toca);
   const grupos = [...agrupar(aporte, (x) => x.origen).values()];
   return {
@@ -84,11 +77,27 @@ function comparacion(periodo) {
 }
 
 const prueba = comparacion(PRUEBA);
+
+// Añadido después de ver el resultado: no decide nada, sirve para entenderlo.
+const espera = Number(elegida.split('-')[1]);
+caminos.set('solo-esperar', recorrido({ elegir: (a, t) => soloEsperar(a, t, espera) }));
+const meses = Array.from({ length: 11 }, (_, i) => {
+  const mes = `2026-${String(i + 2).padStart(2, '0')}`;
+  const periodo = [dia(`${mes}-01`), Math.min(PRUEBA[1], dia(`2026-${String(i + 3).padStart(2, '0')}-01`) - DIA || PRUEBA[1])];
+  const [a, b, c] = ['madura-0', elegida, 'solo-esperar'].map((n) => redondo(evaluar(caminos.get(n), periodo, regresiones).exposicion));
+  return { mes, actualizaSiempre: a, regla: b, soloEsperar: c };
+});
 const regla = {
   elegida,
   eleccion: entrena.map((e) => ({ ...corto({ ...e, regla: 0 }), regla: e.regla })),
   comprobacion: prueba,
   contrasteHasta24Noviembre: comparacion(CONTRASTE),
+  posterior: {
+    aviso: 'Calculado después de ver el resultado. No interviene en la decisión.',
+    soloEsperarEnEleccion: corto(evaluar(caminos.get('solo-esperar'), ENTRENA, visiblesEntrena)),
+    soloEsperarEnComprobacion: corto(evaluar(caminos.get('solo-esperar'), PRUEBA, regresiones)),
+    porMes: meses,
+  },
   todasEnComprobacion: candidatas.map((c) => ({ ...corto(evaluar(caminos.get(c.nombre), PRUEBA, regresiones)), regla: c.nombre })),
   mejora: prueba.cambioPorcentual <= -20 && prueba.intervalo95Diferencia[1] < 0,
 };
@@ -97,4 +106,4 @@ const previo = JSON.parse(readFileSync(destino, 'utf8'));
 writeFileSync(destino, `${JSON.stringify({ ...previo, regla }, null, 1)}\n`);
 console.table(entrena.map((e) => ({ ...corto({ ...e, regla: 0 }), regla: e.regla })));
 console.table(regla.todasEnComprobacion);
-console.log(JSON.stringify({ elegida, prueba, contraste: regla.contrasteHasta24Noviembre, mejora: regla.mejora }, null, 1));
+console.log(JSON.stringify({ elegida, prueba, contraste: regla.contrasteHasta24Noviembre, mejora: regla.mejora, posterior: regla.posterior }, null, 1));

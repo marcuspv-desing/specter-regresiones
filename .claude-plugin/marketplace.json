@@ -1,0 +1,12 @@
+{
+  "name": "specter-regresiones",
+  "description": "Regresiones declaradas de Claude Code, por Specter Control.",
+  "owner": { "name": "Specter Control" },
+  "plugins": [
+    {
+      "name": "specter-regresiones",
+      "source": "./",
+      "description": "Dice qué regresiones declaradas afectan a tu versión de Claude Code y en cuál se arreglaron."
+    }
+  ]
+}

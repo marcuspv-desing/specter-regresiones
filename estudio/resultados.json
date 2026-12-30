@@ -459,6 +459,93 @@
     1.25
    ]
   },
+  "posterior": {
+   "aviso": "Calculado después de ver el resultado. No interviene en la decisión.",
+   "soloEsperarEnEleccion": {
+    "dias": 273,
+    "exposicion": 1.09,
+    "diasConAlguna": 188,
+    "retrasoDias": 9.79,
+    "arreglosPendientes": 169.78,
+    "actualizaciones": 180
+   },
+   "soloEsperarEnComprobacion": {
+    "dias": 54,
+    "exposicion": 1.17,
+    "diasConAlguna": 34,
+    "retrasoDias": 10.01,
+    "arreglosPendientes": 509.67,
+    "actualizaciones": 29
+   },
+   "porMes": [
+    {
+     "mes": "2026-02",
+     "actualizaSiempre": 0.11,
+     "regla": 0,
+     "soloEsperar": 0.07
+    },
+    {
+     "mes": "2026-03",
+     "actualizaSiempre": 1.19,
+     "regla": 0.55,
+     "soloEsperar": 0.81
+    },
+    {
+     "mes": "2026-04",
+     "actualizaSiempre": 0.7,
+     "regla": 0.37,
+     "soloEsperar": 0.93
+    },
+    {
+     "mes": "2026-05",
+     "actualizaSiempre": 1.71,
+     "regla": 0.45,
+     "soloEsperar": 1.23
+    },
+    {
+     "mes": "2026-06",
+     "actualizaSiempre": 1.4,
+     "regla": 1,
+     "soloEsperar": 1.7
+    },
+    {
+     "mes": "2026-07",
+     "actualizaSiempre": 0.97,
+     "regla": 0.87,
+     "soloEsperar": 1.35
+    },
+    {
+     "mes": "2026-08",
+     "actualizaSiempre": 1.42,
+     "regla": 0,
+     "soloEsperar": 1.16
+    },
+    {
+     "mes": "2026-09",
+     "actualizaSiempre": 0.83,
+     "regla": 0.73,
+     "soloEsperar": 0.93
+    },
+    {
+     "mes": "2026-10",
+     "actualizaSiempre": 1.94,
+     "regla": 0.03,
+     "soloEsperar": 1.71
+    },
+    {
+     "mes": "2026-11",
+     "actualizaSiempre": 0.43,
+     "regla": 0.63,
+     "soloEsperar": 0.83
+    },
+    {
+     "mes": "2026-12",
+     "actualizaSiempre": 4.25,
+     "regla": 0.83,
+     "soloEsperar": 1.58
+    }
+   ]
+  },
   "todasEnComprobacion": [
    {
     "dias": 54,

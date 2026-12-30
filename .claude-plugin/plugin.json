@@ -1,0 +1,9 @@
+{
+  "name": "specter-regresiones",
+  "version": "0.1.0",
+  "description": "Dice qué regresiones declaradas afectan a tu versión de Claude Code y en cuál se arreglaron. No actualiza nada.",
+  "author": { "name": "Specter Control" },
+  "homepage": "https://github.com/marcuspv-desing/specter-regresiones",
+  "repository": "https://github.com/marcuspv-desing/specter-regresiones",
+  "license": "MIT"
+}
