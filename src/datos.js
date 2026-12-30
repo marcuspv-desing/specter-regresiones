@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-import { extraer, leerChangelog } from './extraer.js';
+import { ARREGLO, extraer, leerChangelog } from './extraer.js';
 import { comparar } from './version.js';
 
 export const URL_CHANGELOG = 'https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md';
@@ -14,16 +14,16 @@ export function cargar() {
 /** Une el changelog con las fechas de publicación de npm. */
 export function construir(md, npm, consultado) {
   const regresiones = extraer(md);
-  const enChangelog = new Set(leerChangelog(md).map((v) => v.version));
-  if (!enChangelog.size) throw new ErrorHerramienta('El changelog descargado no tiene el formato esperado.');
+  const lineas = new Map(leerChangelog(md).map((v) => [v.version, v.lineas]));
+  if (!lineas.size) throw new ErrorHerramienta('El changelog descargado no tiene el formato esperado.');
   const fechas = Object.entries(npm?.time ?? {}).filter(([v]) => /^\d+\.\d+\.\d+$/.test(v));
   if (!fechas.length) throw new ErrorHerramienta('La respuesta de npm no trae fechas de publicación.');
   const mapa = new Map(fechas);
-  const todas = [...new Set([...enChangelog, ...mapa.keys()])].sort(comparar);
+  const todas = [...new Set([...lineas.keys(), ...mapa.keys()])].sort(comparar);
   return {
     consultado,
     fuentes: { changelog: URL_CHANGELOG, fechas: `${URL_NPM} (campo "time")` },
-    versiones: todas.map((version) => ({ version, fecha: mapa.get(version) ?? null, enChangelog: enChangelog.has(version) })),
+    versiones: todas.map((version) => ({ version, fecha: mapa.get(version) ?? null, enChangelog: lineas.has(version), arreglos: (lineas.get(version) ?? []).filter((l) => ARREGLO.test(l)).length })),
     regresiones,
   };
 }

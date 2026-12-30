@@ -1,0 +1,610 @@
+{
+ "duracion": {
+  "corte": {
+   "ultimaVersion": "2.1.358",
+   "publicada": "2026-12-24T03:45:46.127Z",
+   "consultado": "2026-12-30T00:42:19.709Z",
+   "sha256Changelog": "41c273f528b08b5d5528e87f5e6d8d93bfc62d5b9a9746b506e28a756debc294"
+  },
+  "corpus": {
+   "versionesEnChangelog": 470,
+   "lineasDeArreglo": 7883,
+   "regresiones": 109,
+   "declaradas": 97,
+   "fechadas": 12,
+   "conOrigen": 91,
+   "sinOrigen": 18,
+   "medidas": 90,
+   "origenNoPublicado": [
+    "2.1.255"
+   ]
+  },
+  "todas": {
+   "casos": 90,
+   "versionesDeOrigen": 56,
+   "enVersiones": {
+    "mediana": 3,
+    "intervalo95Mediana": [
+     2,
+     4
+    ],
+    "p25": 1,
+    "p75": 5.75,
+    "p90": 11.1,
+    "minimo": 1,
+    "maximo": 28
+   },
+   "enDias": {
+    "mediana": 3.02,
+    "intervalo95Mediana": [
+     1.93,
+     4.31
+    ],
+    "p25": 1.02,
+    "p75": 6.08,
+    "p90": 11.11,
+    "minimo": 0.19,
+    "maximo": 30.24
+   },
+   "arregladasEnLaSiguienteVersion": 32,
+   "arregladasEn7Dias": 72,
+   "arregladasEn14Dias": 84
+  },
+  "soloDeclaradas": {
+   "casos": 78,
+   "versionesDeOrigen": 49,
+   "enVersiones": {
+    "mediana": 3,
+    "intervalo95Mediana": [
+     1,
+     4
+    ],
+    "p25": 1,
+    "p75": 5,
+    "p90": 10.6,
+    "minimo": 1,
+    "maximo": 28
+   },
+   "enDias": {
+    "mediana": 3.02,
+    "intervalo95Mediana": [
+     1.93,
+     3.95
+    ],
+    "p25": 1.01,
+    "p75": 6.02,
+    "p90": 9.65,
+    "minimo": 0.19,
+    "maximo": 30.24
+   },
+   "arregladasEnLaSiguienteVersion": 30,
+   "arregladasEn7Dias": 63,
+   "arregladasEn14Dias": 73
+  },
+  "origenHace60DiasOMas": {
+   "casos": 54,
+   "versionesDeOrigen": 43,
+   "enVersiones": {
+    "mediana": 3.5,
+    "intervalo95Mediana": [
+     3,
+     5
+    ],
+    "p25": 1.25,
+    "p75": 7,
+    "p90": 12.7,
+    "minimo": 1,
+    "maximo": 28
+   },
+   "enDias": {
+    "mediana": 4.31,
+    "intervalo95Mediana": [
+     2.99,
+     6.03
+    ],
+    "p25": 1.99,
+    "p75": 7.08,
+    "p90": 12.36,
+    "minimo": 0.19,
+    "maximo": 30.24
+   },
+   "arregladasEnLaSiguienteVersion": 14,
+   "arregladasEn7Dias": 39,
+   "arregladasEn14Dias": 50
+  },
+  "porArea": {
+   "permisos": {
+    "regresiones": 22,
+    "medidas": 21,
+    "medianaDias": 1.93
+   },
+   "extensiones": {
+    "regresiones": 19,
+    "medidas": 16,
+    "medianaDias": 5.45
+   },
+   "rendimiento": {
+    "regresiones": 18,
+    "medidas": 9,
+    "medianaDias": 6.02
+   },
+   "proveedores": {
+    "regresiones": 18,
+    "medidas": 16,
+    "medianaDias": 1.01
+   },
+   "comandos": {
+    "regresiones": 17,
+    "medidas": 15,
+    "medianaDias": 2.02
+   },
+   "agentes": {
+    "regresiones": 15,
+    "medidas": 14,
+    "medianaDias": 3.02
+   },
+   "terminal": {
+    "regresiones": 15,
+    "medidas": 11,
+    "medianaDias": 5.26
+   },
+   "nube": {
+    "regresiones": 13,
+    "medidas": 13,
+    "medianaDias": 3.03
+   },
+   "editor": {
+    "regresiones": 10,
+    "medidas": 10,
+    "medianaDias": 5.4
+   },
+   "cuenta": {
+    "regresiones": 10,
+    "medidas": 7,
+    "medianaDias": 1.01
+   },
+   "conversaciones": {
+    "regresiones": 9,
+    "medidas": 9,
+    "medianaDias": 4.31
+   },
+   "instalacion": {
+    "regresiones": 6,
+    "medidas": 5,
+    "medianaDias": 3.03
+   },
+   "otra": {
+    "regresiones": 5,
+    "medidas": 4,
+    "medianaDias": null
+   }
+  },
+  "porSistema": {
+   "no indicado": {
+    "regresiones": 91,
+    "medidas": 75,
+    "medianaDias": 3.02
+   },
+   "macos": {
+    "regresiones": 11,
+    "medidas": 9,
+    "medianaDias": 2.93
+   },
+   "windows": {
+    "regresiones": 6,
+    "medidas": 5,
+    "medianaDias": 3.02
+   },
+   "linux": {
+    "regresiones": 3,
+    "medidas": 3,
+    "medianaDias": null
+   },
+   "wsl": {
+    "regresiones": 1,
+    "medidas": 1,
+    "medianaDias": null
+   }
+  },
+  "versionesQueMasRompieron": [
+   {
+    "version": "2.1.347",
+    "regresiones": 9
+   },
+   {
+    "version": "2.1.348",
+    "regresiones": 7
+   },
+   {
+    "version": "2.1.349",
+    "regresiones": 4
+   },
+   {
+    "version": "2.1.353",
+    "regresiones": 3
+   },
+   {
+    "version": "2.1.333",
+    "regresiones": 3
+   }
+  ],
+  "masLargas": [
+   {
+    "origen": "2.1.181",
+    "arreglo": "2.1.214",
+    "dias": 30.2,
+    "versiones": 28
+   },
+   {
+    "origen": "2.1.69",
+    "arreglo": "2.1.90",
+    "dias": 28.1,
+    "versiones": 20
+   },
+   {
+    "origen": "2.1.302",
+    "arreglo": "2.1.321",
+    "dias": 24.1,
+    "versiones": 17
+   },
+   {
+    "origen": "2.1.333",
+    "arreglo": "2.1.352",
+    "dias": 16.9,
+    "versiones": 15
+   },
+   {
+    "origen": "2.1.247",
+    "arreglo": "2.1.269",
+    "dias": 16,
+    "versiones": 15
+   }
+  ]
+ },
+ "regla": {
+  "elegida": "madura-10",
+  "eleccion": [
+   {
+    "regla": "madura-0",
+    "dias": 273,
+    "exposicion": 1.09,
+    "diasConAlguna": 188,
+    "retrasoDias": 0,
+    "arreglosPendientes": 0,
+    "actualizaciones": 187
+   },
+   {
+    "regla": "madura-1",
+    "dias": 273,
+    "exposicion": 1.08,
+    "diasConAlguna": 188,
+    "retrasoDias": 1,
+    "arreglosPendientes": 18.04,
+    "actualizaciones": 184
+   },
+   {
+    "regla": "madura-2",
+    "dias": 273,
+    "exposicion": 1.05,
+    "diasConAlguna": 186,
+    "retrasoDias": 2.05,
+    "arreglosPendientes": 36.16,
+    "actualizaciones": 178
+   },
+   {
+    "regla": "madura-3",
+    "dias": 273,
+    "exposicion": 0.94,
+    "diasConAlguna": 182,
+    "retrasoDias": 3.27,
+    "arreglosPendientes": 56.07,
+    "actualizaciones": 161
+   },
+   {
+    "regla": "madura-5",
+    "dias": 273,
+    "exposicion": 0.68,
+    "diasConAlguna": 157,
+    "retrasoDias": 6.1,
+    "arreglosPendientes": 103.9,
+    "actualizaciones": 136
+   },
+   {
+    "regla": "madura-7",
+    "dias": 273,
+    "exposicion": 0.53,
+    "diasConAlguna": 144,
+    "retrasoDias": 8.93,
+    "arreglosPendientes": 160.82,
+    "actualizaciones": 109
+   },
+   {
+    "regla": "madura-10",
+    "dias": 273,
+    "exposicion": 0.44,
+    "diasConAlguna": 121,
+    "retrasoDias": 12.25,
+    "arreglosPendientes": 220.59,
+    "actualizaciones": 97
+   },
+   {
+    "regla": "madura-14",
+    "dias": 273,
+    "exposicion": 0.29,
+    "diasConAlguna": 80,
+    "retrasoDias": 17.43,
+    "arreglosPendientes": 295.6,
+    "actualizaciones": 86
+   },
+   {
+    "regla": "reactiva-0",
+    "dias": 273,
+    "exposicion": 0,
+    "diasConAlguna": 0,
+    "retrasoDias": 135.49,
+    "arreglosPendientes": 1696.48,
+    "actualizaciones": 0
+   },
+   {
+    "regla": "reactiva-1",
+    "dias": 273,
+    "exposicion": 0,
+    "diasConAlguna": 0,
+    "retrasoDias": 135.49,
+    "arreglosPendientes": 1696.48,
+    "actualizaciones": 0
+   },
+   {
+    "regla": "reactiva-2",
+    "dias": 273,
+    "exposicion": 0,
+    "diasConAlguna": 0,
+    "retrasoDias": 135.49,
+    "arreglosPendientes": 1696.48,
+    "actualizaciones": 0
+   },
+   {
+    "regla": "reactiva-3",
+    "dias": 273,
+    "exposicion": 0,
+    "diasConAlguna": 0,
+    "retrasoDias": 135.49,
+    "arreglosPendientes": 1696.48,
+    "actualizaciones": 0
+   },
+   {
+    "regla": "reactiva-5",
+    "dias": 273,
+    "exposicion": 0,
+    "diasConAlguna": 0,
+    "retrasoDias": 135.49,
+    "arreglosPendientes": 1696.48,
+    "actualizaciones": 0
+   },
+   {
+    "regla": "reactiva-7",
+    "dias": 273,
+    "exposicion": 0,
+    "diasConAlguna": 0,
+    "retrasoDias": 135.49,
+    "arreglosPendientes": 1696.48,
+    "actualizaciones": 0
+   },
+   {
+    "regla": "reactiva-10",
+    "dias": 273,
+    "exposicion": 0,
+    "diasConAlguna": 0,
+    "retrasoDias": 135.49,
+    "arreglosPendientes": 1696.48,
+    "actualizaciones": 0
+   },
+   {
+    "regla": "reactiva-14",
+    "dias": 273,
+    "exposicion": 0,
+    "diasConAlguna": 0,
+    "retrasoDias": 135.49,
+    "arreglosPendientes": 1696.48,
+    "actualizaciones": 0
+   }
+  ],
+  "comprobacion": {
+   "actualizaSiempre": {
+    "dias": 54,
+    "exposicion": 2.13,
+    "diasConAlguna": 31,
+    "retrasoDias": 0,
+    "arreglosPendientes": 0,
+    "actualizaciones": 31
+   },
+   "reglaElegida": {
+    "dias": 54,
+    "exposicion": 0.72,
+    "diasConAlguna": 29,
+    "retrasoDias": 11.11,
+    "arreglosPendientes": 558,
+    "actualizaciones": 18
+   },
+   "regresionesQueCuentan": 37,
+   "diferencia": -1.41,
+   "cambioPorcentual": -66.1,
+   "intervalo95Diferencia": [
+    -2.41,
+    -0.41
+   ]
+  },
+  "contrasteHasta24Noviembre": {
+   "actualizaSiempre": {
+    "dias": 24,
+    "exposicion": 0.54,
+    "diasConAlguna": 10,
+    "retrasoDias": 0,
+    "arreglosPendientes": 0,
+    "actualizaciones": 12
+   },
+   "reglaElegida": {
+    "dias": 24,
+    "exposicion": 0.79,
+    "diasConAlguna": 19,
+    "retrasoDias": 10.64,
+    "arreglosPendientes": 489.25,
+    "actualizaciones": 9
+   },
+   "regresionesQueCuentan": 3,
+   "diferencia": 0.25,
+   "cambioPorcentual": 46.2,
+   "intervalo95Diferencia": [
+    -0.38,
+    1.25
+   ]
+  },
+  "todasEnComprobacion": [
+   {
+    "dias": 54,
+    "exposicion": 2.13,
+    "diasConAlguna": 31,
+    "retrasoDias": 0,
+    "arreglosPendientes": 0,
+    "actualizaciones": 31,
+    "regla": "madura-0"
+   },
+   {
+    "dias": 54,
+    "exposicion": 1.48,
+    "diasConAlguna": 30,
+    "retrasoDias": 1.62,
+    "arreglosPendientes": 73,
+    "actualizaciones": 21,
+    "regla": "madura-1"
+   },
+   {
+    "dias": 54,
+    "exposicion": 1.52,
+    "diasConAlguna": 31,
+    "retrasoDias": 2.62,
+    "arreglosPendientes": 124.63,
+    "actualizaciones": 21,
+    "regla": "madura-2"
+   },
+   {
+    "dias": 54,
+    "exposicion": 0.94,
+    "diasConAlguna": 29,
+    "retrasoDias": 4.63,
+    "arreglosPendientes": 232.37,
+    "actualizaciones": 17,
+    "regla": "madura-3"
+   },
+   {
+    "dias": 54,
+    "exposicion": 0.81,
+    "diasConAlguna": 29,
+    "retrasoDias": 6.62,
+    "arreglosPendientes": 331.24,
+    "actualizaciones": 15,
+    "regla": "madura-5"
+   },
+   {
+    "dias": 54,
+    "exposicion": 0.78,
+    "diasConAlguna": 29,
+    "retrasoDias": 8.39,
+    "arreglosPendientes": 421.28,
+    "actualizaciones": 16,
+    "regla": "madura-7"
+   },
+   {
+    "dias": 54,
+    "exposicion": 0.72,
+    "diasConAlguna": 29,
+    "retrasoDias": 11.11,
+    "arreglosPendientes": 558,
+    "actualizaciones": 18,
+    "regla": "madura-10"
+   },
+   {
+    "dias": 54,
+    "exposicion": 0.37,
+    "diasConAlguna": 20,
+    "retrasoDias": 16.87,
+    "arreglosPendientes": 853.74,
+    "actualizaciones": 17,
+    "regla": "madura-14"
+   },
+   {
+    "dias": 54,
+    "exposicion": 0,
+    "diasConAlguna": 0,
+    "retrasoDias": 298.74,
+    "arreglosPendientes": 6177.96,
+    "actualizaciones": 0,
+    "regla": "reactiva-0"
+   },
+   {
+    "dias": 54,
+    "exposicion": 0,
+    "diasConAlguna": 0,
+    "retrasoDias": 298.74,
+    "arreglosPendientes": 6177.96,
+    "actualizaciones": 0,
+    "regla": "reactiva-1"
+   },
+   {
+    "dias": 54,
+    "exposicion": 0,
+    "diasConAlguna": 0,
+    "retrasoDias": 298.74,
+    "arreglosPendientes": 6177.96,
+    "actualizaciones": 0,
+    "regla": "reactiva-2"
+   },
+   {
+    "dias": 54,
+    "exposicion": 0,
+    "diasConAlguna": 0,
+    "retrasoDias": 298.74,
+    "arreglosPendientes": 6177.96,
+    "actualizaciones": 0,
+    "regla": "reactiva-3"
+   },
+   {
+    "dias": 54,
+    "exposicion": 0,
+    "diasConAlguna": 0,
+    "retrasoDias": 298.74,
+    "arreglosPendientes": 6177.96,
+    "actualizaciones": 0,
+    "regla": "reactiva-5"
+   },
+   {
+    "dias": 54,
+    "exposicion": 0,
+    "diasConAlguna": 0,
+    "retrasoDias": 298.74,
+    "arreglosPendientes": 6177.96,
+    "actualizaciones": 0,
+    "regla": "reactiva-7"
+   },
+   {
+    "dias": 54,
+    "exposicion": 0,
+    "diasConAlguna": 0,
+    "retrasoDias": 298.74,
+    "arreglosPendientes": 6177.96,
+    "actualizaciones": 0,
+    "regla": "reactiva-10"
+   },
+   {
+    "dias": 54,
+    "exposicion": 0,
+    "diasConAlguna": 0,
+    "retrasoDias": 298.74,
+    "arreglosPendientes": 6177.96,
+    "actualizaciones": 0,
+    "regla": "reactiva-14"
+   }
+  ],
+  "mejora": true
+ }
+}

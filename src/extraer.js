@@ -21,7 +21,7 @@ const SIN_PALABRA = [
   ['as before X', new RegExp(String.raw`\bas\s+before\s+${V}`, 'i')],
 ];
 
-const ARREGLO = /\bfix(?:e[sd])?\b/i;
+export const ARREGLO = /\bfix(?:e[sd])?\b/i;
 // "requires 2.1.300+" habla de un requisito, no de cuándo empezó el fallo.
 const REQUISITO = /\b(?:requires?|needs?)\s+(?:claude code\s+)?(?:version\s+)?$/i;
 // "por ejemplo, en WSL" es un ejemplo, no el único sistema afectado.
