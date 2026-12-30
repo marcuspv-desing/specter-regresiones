@@ -1,0 +1,4447 @@
+{
+ "consultado": "2026-12-30T00:41:10.491Z",
+ "fuentes": {
+  "changelog": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+  "fechas": "https://registry.npmjs.org/@anthropic-ai/claude-code (campo \"time\")"
+ },
+ "versiones": [
+  {
+   "version": "0.2.6",
+   "fecha": "2025-02-24T18:03:41.458Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.7",
+   "fecha": "2025-02-24T18:31:57.017Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.8",
+   "fecha": "2025-02-24T18:38:07.927Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.9",
+   "fecha": "2025-02-24T20:50:11.262Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.14",
+   "fecha": "2025-02-25T22:53:18.971Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.18",
+   "fecha": "2025-02-26T21:59:37.558Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.19",
+   "fecha": "2025-02-27T01:08:32.650Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.21",
+   "fecha": null,
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.25",
+   "fecha": "2025-02-27T23:08:59.360Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.26",
+   "fecha": null,
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.27",
+   "fecha": "2025-02-28T01:40:04.642Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.29",
+   "fecha": "2025-02-28T20:20:23.700Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.30",
+   "fecha": "2025-03-04T18:47:05.839Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.31",
+   "fecha": "2025-03-05T17:48:20.869Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.32",
+   "fecha": "2025-03-05T21:28:22.509Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.33",
+   "fecha": "2025-03-07T23:05:16.317Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.34",
+   "fecha": "2025-03-08T00:48:44.306Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.35",
+   "fecha": "2025-03-08T01:23:34.228Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.36",
+   "fecha": "2025-03-10T23:28:47.867Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.37",
+   "fecha": "2025-03-11T20:49:25.325Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.38",
+   "fecha": "2025-03-12T17:35:30.488Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.39",
+   "fecha": "2025-03-13T01:21:08.162Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.40",
+   "fecha": "2025-03-13T21:05:47.827Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.41",
+   "fecha": "2025-03-14T01:34:42.240Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.42",
+   "fecha": "2025-03-14T16:29:50.959Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.43",
+   "fecha": "2025-03-14T22:43:00.299Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.44",
+   "fecha": "2025-03-15T01:04:24.513Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.45",
+   "fecha": "2025-03-15T03:23:03.350Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.46",
+   "fecha": "2025-03-17T22:13:12.958Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.47",
+   "fecha": "2025-03-18T01:42:37.884Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.48",
+   "fecha": "2025-03-18T01:53:09.696Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.49",
+   "fecha": "2025-03-18T19:18:21.616Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.50",
+   "fecha": "2025-03-19T21:06:46.787Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.51",
+   "fecha": "2025-03-20T17:15:04.548Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.52",
+   "fecha": "2025-03-20T17:21:06.572Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.53",
+   "fecha": "2025-03-21T18:04:02.580Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.54",
+   "fecha": "2025-03-25T20:44:47.993Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.55",
+   "fecha": "2025-03-26T21:40:53.726Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.56",
+   "fecha": "2025-03-27T22:25:37.204Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.57",
+   "fecha": "2025-03-31T23:49:44.153Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.59",
+   "fecha": "2025-04-02T00:24:59.952Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.60",
+   "fecha": "2025-04-02T17:30:14.740Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.61",
+   "fecha": "2025-04-03T01:04:19.442Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.62",
+   "fecha": "2025-04-04T02:56:58.288Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.63",
+   "fecha": null,
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.64",
+   "fecha": "2025-04-04T20:58:54.659Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.65",
+   "fecha": "2025-04-07T22:29:15.495Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.66",
+   "fecha": "2025-04-09T00:04:46.906Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.67",
+   "fecha": "2025-04-09T22:17:47.830Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.68",
+   "fecha": "2025-04-10T20:04:54.725Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.69",
+   "fecha": "2025-04-11T22:30:28.481Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.70",
+   "fecha": "2025-04-15T17:45:55.713Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.72",
+   "fecha": "2025-04-17T14:21:16.372Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.73",
+   "fecha": "2025-04-18T16:34:43.734Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.74",
+   "fecha": "2025-04-18T22:33:26.843Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.75",
+   "fecha": null,
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.76",
+   "fecha": "2025-04-21T21:59:25.609Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.77",
+   "fecha": "2025-04-22T18:07:27.857Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.78",
+   "fecha": "2025-04-22T19:48:55.543Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.79",
+   "fecha": "2025-04-23T17:24:18.815Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.80",
+   "fecha": "2025-04-24T16:07:52.297Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.81",
+   "fecha": "2025-04-24T20:31:29.117Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.82",
+   "fecha": null,
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.83",
+   "fecha": "2025-04-25T17:15:09.772Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.84",
+   "fecha": "2025-04-25T18:55:56.821Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.85",
+   "fecha": "2025-04-25T21:48:38.527Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.86",
+   "fecha": "2025-04-26T00:07:48.834Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.89",
+   "fecha": "2025-04-28T20:15:12.241Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.90",
+   "fecha": "2025-04-29T00:45:19.628Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.91",
+   "fecha": "2025-04-29T20:19:06.809Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.92",
+   "fecha": "2025-04-29T21:02:29.314Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.93",
+   "fecha": "2025-04-30T18:14:42.819Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.94",
+   "fecha": "2025-04-30T19:21:17.898Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.96",
+   "fecha": "2025-05-01T16:23:49.548Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.97",
+   "fecha": "2025-05-01T16:53:07.961Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.98",
+   "fecha": "2025-05-01T23:48:31.409Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.99",
+   "fecha": "2025-05-02T02:28:15.844Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.100",
+   "fecha": "2025-05-02T17:15:38.454Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.101",
+   "fecha": "2025-05-05T15:24:19.332Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.102",
+   "fecha": "2025-05-05T22:58:51.202Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.103",
+   "fecha": "2025-05-06T23:59:01.370Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.104",
+   "fecha": "2025-05-07T19:53:37.472Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.105",
+   "fecha": "2025-05-08T16:41:34.425Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.106",
+   "fecha": "2025-05-09T02:33:11.820Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.107",
+   "fecha": "2025-05-09T16:15:03.847Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.108",
+   "fecha": "2025-05-13T01:55:52.356Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.109",
+   "fecha": "2025-05-13T17:57:15.176Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.113",
+   "fecha": "2025-05-13T23:53:09.326Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.114",
+   "fecha": "2025-05-14T16:30:35.917Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.115",
+   "fecha": "2025-05-15T15:57:31.601Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.116",
+   "fecha": "2025-05-17T20:21:49.934Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.117",
+   "fecha": "2025-05-17T23:51:27.284Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.118",
+   "fecha": "2025-05-18T16:54:30.382Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.119",
+   "fecha": "2025-05-19T04:26:55.850Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.120",
+   "fecha": "2025-05-19T04:59:13.833Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.122",
+   "fecha": "2025-05-19T16:49:36.680Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.123",
+   "fecha": "2025-05-20T19:22:31.365Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.124",
+   "fecha": "2025-05-20T20:28:20.021Z",
+   "enChangelog": false
+  },
+  {
+   "version": "0.2.125",
+   "fecha": "2025-05-21T18:00:11.547Z",
+   "enChangelog": true
+  },
+  {
+   "version": "0.2.126",
+   "fecha": "2025-05-22T02:22:07.953Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.0",
+   "fecha": "2025-05-22T16:57:18.061Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.1",
+   "fecha": "2025-05-22T19:23:37.662Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.2",
+   "fecha": "2025-05-22T21:46:50.893Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.3",
+   "fecha": "2025-05-23T22:46:13.282Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.4",
+   "fecha": "2025-05-28T17:42:44.392Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.5",
+   "fecha": "2025-05-28T23:08:03.022Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.6",
+   "fecha": "2025-05-29T16:33:59.854Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.7",
+   "fecha": "2025-05-30T16:29:49.709Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.8",
+   "fecha": "2025-06-02T16:16:32.619Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.9",
+   "fecha": "2025-06-02T20:37:14.617Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.10",
+   "fecha": "2025-06-03T18:01:21.056Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.11",
+   "fecha": "2025-06-04T16:41:55.904Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.14",
+   "fecha": "2025-06-05T20:48:28.251Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.15",
+   "fecha": "2025-06-05T21:03:35.216Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.16",
+   "fecha": "2025-06-06T01:11:02.870Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.17",
+   "fecha": "2025-06-06T18:44:07.505Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.18",
+   "fecha": "2025-06-09T23:27:59.204Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.19",
+   "fecha": "2025-06-10T18:36:18.261Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.20",
+   "fecha": "2025-06-11T18:19:49.429Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.21",
+   "fecha": "2025-06-11T20:06:48.186Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.22",
+   "fecha": "2025-06-12T15:53:29.220Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.23",
+   "fecha": "2025-06-13T18:50:20.083Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.24",
+   "fecha": "2025-06-14T00:57:41.575Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.25",
+   "fecha": "2025-06-16T22:11:09.938Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.26",
+   "fecha": "2025-06-17T17:08:31.002Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.27",
+   "fecha": "2025-06-17T17:52:47.797Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.28",
+   "fecha": "2025-06-18T17:37:33.722Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.29",
+   "fecha": "2025-06-18T21:49:40.075Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.30",
+   "fecha": "2025-06-19T03:32:45.914Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.31",
+   "fecha": "2025-06-20T18:55:21.438Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.32",
+   "fecha": "2025-06-23T17:30:48.758Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.33",
+   "fecha": "2025-06-23T20:31:06.405Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.34",
+   "fecha": "2025-06-24T19:33:51.376Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.35",
+   "fecha": "2025-06-25T20:08:30.739Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.36",
+   "fecha": "2025-06-27T17:07:11.007Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.37",
+   "fecha": "2025-06-27T23:04:05.745Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.38",
+   "fecha": "2025-06-30T20:29:03.323Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.39",
+   "fecha": "2025-07-01T16:59:41.396Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.40",
+   "fecha": "2025-07-01T22:13:49.506Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.41",
+   "fecha": "2025-07-02T17:45:22.596Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.42",
+   "fecha": "2025-07-03T17:21:24.232Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.43",
+   "fecha": "2025-07-03T17:49:05.564Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.44",
+   "fecha": "2025-07-07T20:55:13.221Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.45",
+   "fecha": "2025-07-08T20:38:34.344Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.46",
+   "fecha": "2025-07-09T18:22:42.205Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.47",
+   "fecha": "2025-07-09T20:27:51.266Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.48",
+   "fecha": "2025-07-10T01:03:27.253Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.49",
+   "fecha": "2025-07-11T19:04:07.167Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.50",
+   "fecha": "2025-07-11T20:36:14.576Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.51",
+   "fecha": "2025-07-11T22:51:14.555Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.52",
+   "fecha": "2025-07-15T04:45:35.705Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.53",
+   "fecha": "2025-07-15T22:12:02.203Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.54",
+   "fecha": "2025-07-16T23:17:02.164Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.55",
+   "fecha": "2025-07-17T18:36:30.054Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.56",
+   "fecha": "2025-07-18T22:59:31.850Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.57",
+   "fecha": "2025-07-21T21:16:32.998Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.58",
+   "fecha": "2025-07-22T22:29:42.405Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.59",
+   "fecha": "2025-07-23T21:14:22.456Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.60",
+   "fecha": "2025-07-24T20:52:22.104Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.61",
+   "fecha": "2025-07-25T20:52:31.027Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.62",
+   "fecha": "2025-07-28T22:04:35.525Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.63",
+   "fecha": "2025-07-29T21:27:31.493Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.64",
+   "fecha": "2025-07-30T21:26:57.879Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.65",
+   "fecha": "2025-07-31T21:44:51.996Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.66",
+   "fecha": "2025-08-01T21:36:21.666Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.67",
+   "fecha": "2025-08-01T22:35:04.073Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.68",
+   "fecha": "2025-08-04T21:14:18.850Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.69",
+   "fecha": "2025-08-05T16:27:31.792Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.70",
+   "fecha": "2025-08-06T19:15:54.940Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.71",
+   "fecha": "2025-08-07T21:33:10.140Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.72",
+   "fecha": "2025-08-08T17:55:21.349Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.73",
+   "fecha": "2025-08-11T21:30:29.164Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.74",
+   "fecha": "2025-08-12T15:58:41.439Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.76",
+   "fecha": "2025-08-12T18:01:01.410Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.77",
+   "fecha": "2025-08-12T19:12:14.663Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.78",
+   "fecha": "2025-08-13T18:08:07.253Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.79",
+   "fecha": "2025-08-13T20:02:55.751Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.80",
+   "fecha": "2025-08-13T20:59:17.592Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.81",
+   "fecha": "2025-08-14T16:41:20.746Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.82",
+   "fecha": "2025-08-15T21:08:19.137Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.83",
+   "fecha": "2025-08-15T23:06:09.923Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.84",
+   "fecha": "2025-08-18T22:36:19.901Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.85",
+   "fecha": "2025-08-19T21:11:17.988Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.86",
+   "fecha": "2025-08-20T22:10:29.765Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.87",
+   "fecha": "2025-08-21T22:21:54.587Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.88",
+   "fecha": "2025-08-22T00:43:54.508Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.89",
+   "fecha": "2025-08-22T22:24:06.066Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.90",
+   "fecha": "2025-08-24T22:41:06.467Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.91",
+   "fecha": "2025-08-25T21:18:17.581Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.92",
+   "fecha": "2025-08-25T22:50:24.852Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.93",
+   "fecha": "2025-08-26T22:22:24.524Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.94",
+   "fecha": "2025-08-27T20:13:08.204Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.95",
+   "fecha": "2025-08-28T01:10:50.366Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.96",
+   "fecha": "2025-08-28T15:04:37.121Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.97",
+   "fecha": null,
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.98",
+   "fecha": "2025-08-29T20:56:53.497Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.100",
+   "fecha": "2025-09-01T22:34:48.950Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.102",
+   "fecha": "2025-09-02T23:17:41.973Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.103",
+   "fecha": "2025-09-03T23:10:53.687Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.105",
+   "fecha": "2025-09-04T15:58:07.057Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.106",
+   "fecha": "2025-09-04T23:22:21.845Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.107",
+   "fecha": "2025-09-05T02:29:07.427Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.108",
+   "fecha": "2025-09-05T22:36:49.343Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.109",
+   "fecha": "2025-09-08T23:01:00.279Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.110",
+   "fecha": "2025-09-09T22:06:44.373Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.111",
+   "fecha": "2025-09-10T22:16:23.609Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.112",
+   "fecha": "2025-09-12T00:07:45.734Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.113",
+   "fecha": "2025-09-13T02:24:02.502Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.114",
+   "fecha": "2025-09-15T21:08:05.119Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.115",
+   "fecha": "2025-09-16T00:07:57.334Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.116",
+   "fecha": "2025-09-16T22:02:38.918Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.117",
+   "fecha": "2025-09-16T23:17:18.784Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.118",
+   "fecha": "2025-09-17T23:41:24.667Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.119",
+   "fecha": "2025-09-18T21:03:38.113Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.120",
+   "fecha": "2025-09-19T21:08:21.676Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.122",
+   "fecha": "2025-09-23T17:35:45.676Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.123",
+   "fecha": "2025-09-23T20:49:33.199Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.124",
+   "fecha": "2025-09-25T01:37:53.959Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.125",
+   "fecha": "2025-09-25T22:46:03.480Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.126",
+   "fecha": "2025-09-26T00:59:58.155Z",
+   "enChangelog": true
+  },
+  {
+   "version": "1.0.127",
+   "fecha": "2025-09-26T17:04:43.234Z",
+   "enChangelog": false
+  },
+  {
+   "version": "1.0.128",
+   "fecha": "2025-09-27T16:06:56.405Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.0.0",
+   "fecha": "2025-09-29T14:41:14.895Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.1",
+   "fecha": "2025-09-30T01:53:50.434Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.2",
+   "fecha": "2025-09-30T23:24:33.425Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.0.3",
+   "fecha": "2025-10-02T01:33:56.691Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.0.5",
+   "fecha": "2025-10-02T16:20:59.106Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.8",
+   "fecha": "2025-10-04T20:44:29.930Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.9",
+   "fecha": "2025-10-06T21:15:21.832Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.10",
+   "fecha": "2025-10-07T19:53:56.866Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.11",
+   "fecha": "2025-10-08T20:13:03.929Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.12",
+   "fecha": "2025-10-09T15:43:28.593Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.13",
+   "fecha": "2025-10-09T17:20:50.066Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.14",
+   "fecha": "2025-10-10T20:46:20.011Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.15",
+   "fecha": "2025-10-14T17:18:10.785Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.17",
+   "fecha": "2025-10-15T15:46:20.184Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.18",
+   "fecha": "2025-10-15T19:45:18.737Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.0.19",
+   "fecha": "2025-10-15T21:35:23.345Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.20",
+   "fecha": "2025-10-16T16:01:05.689Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.21",
+   "fecha": "2025-10-16T23:44:33.813Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.22",
+   "fecha": "2025-10-17T21:40:29.277Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.23",
+   "fecha": "2025-10-20T04:53:47.143Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.0.24",
+   "fecha": "2025-10-20T18:36:49.330Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.25",
+   "fecha": "2025-10-21T21:03:51.747Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.26",
+   "fecha": "2025-10-23T22:43:25.280Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.0.27",
+   "fecha": "2025-10-24T19:50:51.616Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.28",
+   "fecha": "2025-10-27T20:45:04.126Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.29",
+   "fecha": "2025-10-29T23:13:19.522Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.0.30",
+   "fecha": "2025-10-30T22:23:48.671Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.31",
+   "fecha": "2025-10-31T21:19:12.609Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.32",
+   "fecha": "2025-11-03T23:09:10.512Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.33",
+   "fecha": "2025-11-04T22:27:11.403Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.34",
+   "fecha": "2025-11-05T20:44:58.296Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.35",
+   "fecha": "2025-11-06T20:25:20.114Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.36",
+   "fecha": "2025-11-07T21:54:57.368Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.37",
+   "fecha": "2025-11-10T22:05:27.713Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.41",
+   "fecha": "2025-11-14T01:55:35.892Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.42",
+   "fecha": "2025-11-14T23:00:23.267Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.43",
+   "fecha": "2025-11-17T22:19:17.451Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.44",
+   "fecha": "2025-11-18T04:31:13.133Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.0.45",
+   "fecha": "2025-11-18T16:31:06.710Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.46",
+   "fecha": "2025-11-19T04:19:08.870Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.47",
+   "fecha": "2025-11-19T22:38:50.075Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.49",
+   "fecha": "2025-11-21T00:00:19.160Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.50",
+   "fecha": "2025-11-21T17:13:30.845Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.51",
+   "fecha": "2025-11-24T18:27:18.026Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.52",
+   "fecha": "2025-11-24T23:01:06.778Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.53",
+   "fecha": "2025-11-25T01:12:33.504Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.0.54",
+   "fecha": "2025-11-25T23:52:47.226Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.55",
+   "fecha": "2025-11-26T22:54:58.963Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.56",
+   "fecha": "2025-12-01T23:38:38.455Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.57",
+   "fecha": "2025-12-03T04:52:56.549Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.58",
+   "fecha": "2025-12-03T18:34:25.537Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.59",
+   "fecha": "2025-12-04T21:59:34.519Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.60",
+   "fecha": "2025-12-05T21:53:25.502Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.61",
+   "fecha": "2025-12-07T09:21:37.086Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.62",
+   "fecha": "2025-12-09T00:21:11.631Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.63",
+   "fecha": "2025-12-09T19:44:13.876Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.0.64",
+   "fecha": "2025-12-10T01:15:46.128Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.65",
+   "fecha": "2025-12-11T02:41:29.924Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.66",
+   "fecha": "2025-12-11T19:03:40.985Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.0.67",
+   "fecha": "2025-12-11T23:56:31.532Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.68",
+   "fecha": "2025-12-12T22:56:02.877Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.69",
+   "fecha": "2025-12-13T00:32:30.208Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.70",
+   "fecha": "2025-12-15T22:38:58.864Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.71",
+   "fecha": "2025-12-16T21:30:39.801Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.72",
+   "fecha": "2025-12-17T21:21:00.969Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.73",
+   "fecha": "2025-12-18T23:25:55.278Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.74",
+   "fecha": "2025-12-19T21:08:38.116Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.75",
+   "fecha": "2025-12-20T17:19:09.800Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.76",
+   "fecha": "2025-12-22T23:56:39.366Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.0.77",
+   "fecha": "2026-01-06T00:26:25.533Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.0",
+   "fecha": "2026-01-07T02:43:04.533Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.1",
+   "fecha": "2026-01-07T21:10:49.347Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.2",
+   "fecha": "2026-01-08T21:19:38.381Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.3",
+   "fecha": "2026-01-09T21:05:42.894Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.4",
+   "fecha": "2026-01-10T22:23:31.653Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.5",
+   "fecha": "2026-01-11T21:30:08.609Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.6",
+   "fecha": "2026-01-13T01:42:47.331Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.7",
+   "fecha": "2026-01-13T22:55:49.806Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.8",
+   "fecha": "2026-01-15T00:41:01.272Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.9",
+   "fecha": "2026-01-15T23:59:29.275Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.10",
+   "fecha": "2026-01-17T00:11:29.352Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.11",
+   "fecha": "2026-01-17T01:19:37.165Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.12",
+   "fecha": "2026-01-17T15:40:35.547Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.14",
+   "fecha": "2026-01-20T22:37:25.754Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.15",
+   "fecha": "2026-01-21T21:25:20.551Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.16",
+   "fecha": "2026-01-22T19:03:08.904Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.17",
+   "fecha": "2026-01-22T21:01:58.555Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.18",
+   "fecha": "2026-01-22T22:44:46.204Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.19",
+   "fecha": "2026-01-23T21:14:31.264Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.20",
+   "fecha": "2026-01-27T00:39:43.153Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.21",
+   "fecha": "2026-01-28T01:37:44.595Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.22",
+   "fecha": "2026-01-28T06:34:26.808Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.23",
+   "fecha": "2026-01-29T00:19:09.656Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.25",
+   "fecha": "2026-01-29T20:33:53.330Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.26",
+   "fecha": "2026-01-30T02:13:52.624Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.27",
+   "fecha": "2026-01-30T19:51:58.456Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.28",
+   "fecha": "2026-01-31T18:42:19.367Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.29",
+   "fecha": "2026-01-31T20:13:22.486Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.30",
+   "fecha": "2026-02-03T16:34:38.489Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.31",
+   "fecha": "2026-02-04T00:02:11.559Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.32",
+   "fecha": "2026-02-05T17:03:20.616Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.33",
+   "fecha": "2026-02-06T00:16:13.218Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.34",
+   "fecha": "2026-02-06T06:38:12.412Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.36",
+   "fecha": "2026-02-07T17:25:00.190Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.37",
+   "fecha": "2026-02-07T18:39:35.597Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.38",
+   "fecha": "2026-02-10T00:06:12.496Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.39",
+   "fecha": "2026-02-10T21:12:16.378Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.40",
+   "fecha": "2026-02-12T00:55:05.431Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.41",
+   "fecha": "2026-02-13T01:12:41.057Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.42",
+   "fecha": "2026-02-13T18:56:56.084Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.43",
+   "fecha": null,
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.44",
+   "fecha": "2026-02-16T20:51:18.785Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.45",
+   "fecha": "2026-02-17T17:33:48.506Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.46",
+   "fecha": null,
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.47",
+   "fecha": "2026-02-18T20:15:11.998Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.48",
+   "fecha": "2026-02-19T20:50:30.541Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.49",
+   "fecha": "2026-02-19T22:39:45.313Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.50",
+   "fecha": "2026-02-20T23:09:38.385Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.51",
+   "fecha": "2026-02-23T23:44:09.342Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.52",
+   "fecha": "2026-02-24T06:00:40.801Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.53",
+   "fecha": "2026-02-24T22:44:13.059Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.54",
+   "fecha": "2026-02-25T02:06:31.244Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.55",
+   "fecha": "2026-02-25T02:42:12.579Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.56",
+   "fecha": "2026-02-25T05:55:32.621Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.58",
+   "fecha": "2026-02-25T19:22:07.859Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.59",
+   "fecha": "2026-02-25T23:38:34.475Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.61",
+   "fecha": "2026-02-26T21:40:54.613Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.62",
+   "fecha": "2026-02-27T01:24:31.775Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.63",
+   "fecha": "2026-02-28T02:43:42.865Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.64",
+   "fecha": "2026-03-03T03:19:58.867Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.66",
+   "fecha": "2026-03-04T00:19:58.178Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.67",
+   "fecha": "2026-03-04T05:31:10.915Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.68",
+   "fecha": "2026-03-04T09:20:53.882Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.69",
+   "fecha": "2026-03-04T21:46:46.306Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.70",
+   "fecha": "2026-03-06T00:09:06.874Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.71",
+   "fecha": "2026-03-06T22:47:03.532Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.72",
+   "fecha": "2026-03-09T23:29:16.565Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.73",
+   "fecha": "2026-03-11T17:39:34.332Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.74",
+   "fecha": "2026-03-11T23:31:27.307Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.75",
+   "fecha": "2026-03-13T15:51:07.443Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.76",
+   "fecha": "2026-03-14T00:14:17.770Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.77",
+   "fecha": "2026-03-16T22:16:52.510Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.78",
+   "fecha": "2026-03-17T21:04:05.836Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.79",
+   "fecha": "2026-03-18T21:34:08.611Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.80",
+   "fecha": "2026-03-19T21:01:31.134Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.81",
+   "fecha": "2026-03-20T21:27:19.603Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.83",
+   "fecha": "2026-03-24T22:16:47.275Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.84",
+   "fecha": "2026-03-25T23:50:13.505Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.85",
+   "fecha": "2026-03-26T20:55:47.623Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.86",
+   "fecha": "2026-03-27T20:30:19.481Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.87",
+   "fecha": "2026-03-29T01:40:52.719Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.88",
+   "fecha": "2026-03-30T22:36:48.424Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.89",
+   "fecha": "2026-03-31T23:32:40.530Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.90",
+   "fecha": "2026-04-01T23:31:39.018Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.91",
+   "fecha": "2026-04-02T22:37:15.575Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.92",
+   "fecha": "2026-04-04T00:05:59.607Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.94",
+   "fecha": "2026-04-07T21:04:05.380Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.96",
+   "fecha": "2026-04-08T04:32:44.614Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.97",
+   "fecha": "2026-04-08T21:27:55.556Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.98",
+   "fecha": "2026-04-09T18:08:49.739Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.100",
+   "fecha": "2026-04-10T05:00:41.623Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.101",
+   "fecha": "2026-04-10T18:41:55.480Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.104",
+   "fecha": "2026-04-12T02:26:22.100Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.105",
+   "fecha": "2026-04-13T19:51:19.552Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.107",
+   "fecha": "2026-04-14T05:18:14.905Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.108",
+   "fecha": "2026-04-14T18:35:26.902Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.109",
+   "fecha": "2026-04-15T03:45:21.462Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.110",
+   "fecha": "2026-04-15T20:40:53.190Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.111",
+   "fecha": "2026-04-16T15:16:09.415Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.112",
+   "fecha": "2026-04-16T19:23:46.419Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.113",
+   "fecha": "2026-04-17T19:09:22.930Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.114",
+   "fecha": "2026-04-17T23:26:20.555Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.116",
+   "fecha": "2026-04-20T19:24:52.313Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.117",
+   "fecha": "2026-04-21T21:54:08.640Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.118",
+   "fecha": "2026-04-22T23:48:56.690Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.119",
+   "fecha": "2026-04-23T21:36:46.450Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.120",
+   "fecha": "2026-04-24T23:02:49.608Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.121",
+   "fecha": "2026-04-27T19:39:46.659Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.122",
+   "fecha": "2026-04-28T17:35:53.730Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.123",
+   "fecha": "2026-04-29T01:52:47.690Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.124",
+   "fecha": "2026-04-30T01:39:41.460Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.126",
+   "fecha": "2026-04-30T20:30:34.530Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.128",
+   "fecha": "2026-05-04T19:29:23.662Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.129",
+   "fecha": "2026-05-05T18:22:55.515Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.131",
+   "fecha": "2026-05-06T07:41:53.401Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.132",
+   "fecha": "2026-05-06T19:10:04.541Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.133",
+   "fecha": "2026-05-07T20:19:32.227Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.136",
+   "fecha": "2026-05-08T16:30:41.957Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.137",
+   "fecha": "2026-05-09T00:04:08.277Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.138",
+   "fecha": "2026-05-09T05:57:28.355Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.139",
+   "fecha": "2026-05-11T18:09:28.537Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.140",
+   "fecha": "2026-05-12T19:50:28.781Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.141",
+   "fecha": "2026-05-13T22:42:55.615Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.142",
+   "fecha": "2026-05-14T20:17:28.262Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.143",
+   "fecha": "2026-05-15T18:45:53.727Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.144",
+   "fecha": "2026-05-18T19:57:54.760Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.145",
+   "fecha": "2026-05-19T17:40:52.477Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.146",
+   "fecha": "2026-05-20T20:14:13.615Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.147",
+   "fecha": "2026-05-21T17:16:38.999Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.148",
+   "fecha": "2026-05-22T00:10:02.193Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.149",
+   "fecha": "2026-05-22T18:27:11.623Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.150",
+   "fecha": "2026-05-23T02:27:17.096Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.152",
+   "fecha": "2026-05-26T21:38:29.002Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.153",
+   "fecha": "2026-05-27T21:46:58.252Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.154",
+   "fecha": "2026-05-28T15:40:50.400Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.156",
+   "fecha": "2026-05-28T20:12:52.621Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.157",
+   "fecha": "2026-05-29T17:30:02.357Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.158",
+   "fecha": "2026-05-30T01:12:23.617Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.159",
+   "fecha": "2026-05-31T17:50:06.818Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.160",
+   "fecha": "2026-06-01T20:03:23.202Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.161",
+   "fecha": "2026-06-02T17:38:46.406Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.162",
+   "fecha": "2026-06-03T18:09:44.344Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.163",
+   "fecha": "2026-06-04T17:56:01.880Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.165",
+   "fecha": "2026-06-05T05:22:42.188Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.166",
+   "fecha": "2026-06-05T19:01:59.944Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.167",
+   "fecha": "2026-06-06T01:18:42.588Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.168",
+   "fecha": "2026-06-06T23:32:52.332Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.169",
+   "fecha": "2026-06-08T18:11:20.859Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.170",
+   "fecha": "2026-06-09T16:15:44.470Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.172",
+   "fecha": "2026-06-10T17:55:48.479Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.173",
+   "fecha": "2026-06-11T02:09:50.066Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.174",
+   "fecha": "2026-06-11T22:27:52.061Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.175",
+   "fecha": "2026-06-12T02:10:22.132Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.176",
+   "fecha": "2026-06-12T19:45:41.757Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.177",
+   "fecha": "2026-06-13T01:04:21.745Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.178",
+   "fecha": "2026-06-15T19:03:37.553Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.179",
+   "fecha": "2026-06-16T17:51:27.805Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.181",
+   "fecha": "2026-06-17T18:28:59.962Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.182",
+   "fecha": "2026-06-18T22:06:42.222Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.183",
+   "fecha": "2026-06-19T00:02:37.935Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.185",
+   "fecha": "2026-06-20T16:54:36.327Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.186",
+   "fecha": "2026-06-22T18:03:48.955Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.187",
+   "fecha": "2026-06-23T17:55:41.991Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.190",
+   "fecha": "2026-06-24T14:39:56.222Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.191",
+   "fecha": "2026-06-24T18:54:40.112Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.193",
+   "fecha": "2026-06-25T19:05:08.367Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.195",
+   "fecha": "2026-06-26T18:16:23.150Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.196",
+   "fecha": "2026-06-29T20:08:58.871Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.197",
+   "fecha": "2026-06-30T13:31:18.806Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.198",
+   "fecha": "2026-07-01T16:50:16.245Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.199",
+   "fecha": "2026-07-02T17:33:48.451Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.200",
+   "fecha": "2026-07-03T04:33:49.616Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.201",
+   "fecha": "2026-07-03T20:52:33.551Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.202",
+   "fecha": "2026-07-06T20:41:23.105Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.203",
+   "fecha": "2026-07-07T17:40:17.341Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.204",
+   "fecha": "2026-07-08T00:04:57.555Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.205",
+   "fecha": "2026-07-08T19:34:57.777Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.206",
+   "fecha": "2026-07-09T17:54:03.009Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.207",
+   "fecha": "2026-07-10T22:25:09.430Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.208",
+   "fecha": "2026-07-13T21:31:27.921Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.209",
+   "fecha": "2026-07-14T04:45:37.792Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.210",
+   "fecha": "2026-07-14T19:39:21.730Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.211",
+   "fecha": "2026-07-15T19:24:07.013Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.212",
+   "fecha": "2026-07-16T19:20:24.324Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.213",
+   "fecha": "2026-07-17T22:26:26.753Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.214",
+   "fecha": "2026-07-18T00:13:41.661Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.215",
+   "fecha": "2026-07-19T00:53:37.170Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.216",
+   "fecha": "2026-07-20T20:19:37.447Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.217",
+   "fecha": "2026-07-21T19:55:38.926Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.218",
+   "fecha": "2026-07-22T19:55:32.144Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.219",
+   "fecha": "2026-07-24T16:11:49.832Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.220",
+   "fecha": "2026-07-24T23:11:21.821Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.221",
+   "fecha": "2026-08-03T22:16:25.561Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.222",
+   "fecha": "2026-08-04T20:37:17.953Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.223",
+   "fecha": "2026-08-05T22:51:13.206Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.224",
+   "fecha": "2026-08-07T01:36:32.682Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.225",
+   "fecha": "2026-08-07T23:08:56.171Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.226",
+   "fecha": "2026-08-08T01:53:22.182Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.227",
+   "fecha": "2026-08-10T20:56:57.591Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.228",
+   "fecha": "2026-08-11T17:45:45.882Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.229",
+   "fecha": "2026-08-12T19:28:48.616Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.231",
+   "fecha": "2026-08-13T08:27:21.757Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.232",
+   "fecha": "2026-08-13T21:30:53.194Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.233",
+   "fecha": "2026-08-14T18:50:44.102Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.234",
+   "fecha": "2026-08-17T18:19:13.187Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.235",
+   "fecha": "2026-08-18T18:24:10.210Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.236",
+   "fecha": "2026-08-19T18:45:14.539Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.237",
+   "fecha": "2026-08-19T23:57:54.833Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.238",
+   "fecha": "2026-08-20T18:01:54.712Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.239",
+   "fecha": "2026-08-21T17:18:54.506Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.240",
+   "fecha": "2026-08-22T13:03:23.566Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.241",
+   "fecha": "2026-08-22T23:58:33.046Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.242",
+   "fecha": "2026-08-24T19:16:14.767Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.243",
+   "fecha": "2026-08-24T23:10:45.498Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.245",
+   "fecha": "2026-08-25T04:45:52.102Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.246",
+   "fecha": "2026-08-25T19:17:34.421Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.247",
+   "fecha": "2026-08-26T18:02:01.046Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.248",
+   "fecha": "2026-08-27T20:35:36.671Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.250",
+   "fecha": "2026-08-27T22:27:48.314Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.251",
+   "fecha": "2026-08-28T15:34:26.421Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.252",
+   "fecha": "2026-08-31T17:07:28.168Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.257",
+   "fecha": "2026-09-01T17:15:33.223Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.258",
+   "fecha": "2026-09-01T22:25:07.449Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.259",
+   "fecha": "2026-09-02T21:21:42.115Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.260",
+   "fecha": "2026-09-03T22:32:02.087Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.261",
+   "fecha": "2026-09-04T17:49:34.927Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.263",
+   "fecha": "2026-09-06T02:07:58.391Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.265",
+   "fecha": "2026-09-08T19:05:16.492Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.266",
+   "fecha": "2026-09-08T23:32:32.880Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.267",
+   "fecha": "2026-09-09T18:25:42.820Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.268",
+   "fecha": "2026-09-10T18:41:11.770Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.269",
+   "fecha": "2026-09-11T18:12:49.253Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.270",
+   "fecha": "2026-09-12T18:52:44.937Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.271",
+   "fecha": "2026-09-14T19:45:19.456Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.272",
+   "fecha": "2026-09-14T23:34:13.565Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.273",
+   "fecha": "2026-09-15T18:06:34.098Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.274",
+   "fecha": "2026-09-16T22:36:09.883Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.275",
+   "fecha": "2026-09-17T20:20:31.805Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.276",
+   "fecha": "2026-09-18T01:39:31.986Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.277",
+   "fecha": "2026-09-18T16:22:26.548Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.278",
+   "fecha": "2026-09-19T01:48:59.758Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.280",
+   "fecha": "2026-09-22T15:44:39.443Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.281",
+   "fecha": "2026-09-23T17:01:17.780Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.282",
+   "fecha": "2026-09-24T15:56:22.706Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.283",
+   "fecha": "2026-09-25T18:46:11.330Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.284",
+   "fecha": "2026-09-28T17:11:59.750Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.285",
+   "fecha": "2026-09-29T17:32:09.173Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.286",
+   "fecha": "2026-09-30T17:14:38.859Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.287",
+   "fecha": "2026-10-01T16:59:25.986Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.288",
+   "fecha": "2026-10-02T18:30:40.093Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.289",
+   "fecha": "2026-10-03T20:12:02.717Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.290",
+   "fecha": "2026-10-05T18:12:44.907Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.291",
+   "fecha": "2026-10-06T03:32:36.856Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.292",
+   "fecha": "2026-10-06T17:10:31.715Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.293",
+   "fecha": "2026-10-07T17:18:04.464Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.294",
+   "fecha": "2026-10-08T03:42:57.084Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.295",
+   "fecha": "2026-10-08T18:22:58.621Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.296",
+   "fecha": "2026-10-09T16:58:10.924Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.299",
+   "fecha": "2026-10-14T00:23:19.588Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.300",
+   "fecha": "2026-10-14T14:27:26.554Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.301",
+   "fecha": "2026-10-15T14:34:23.330Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.302",
+   "fecha": "2026-10-16T16:48:28.057Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.303",
+   "fecha": "2026-10-18T21:15:23.178Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.304",
+   "fecha": "2026-10-19T19:47:15.337Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.305",
+   "fecha": "2026-10-20T19:29:36.816Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.306",
+   "fecha": "2026-10-21T02:28:47.495Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.307",
+   "fecha": "2026-10-21T20:47:18.383Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.308",
+   "fecha": "2026-10-22T04:19:48.902Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.309",
+   "fecha": "2026-10-22T20:34:13.713Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.310",
+   "fecha": "2026-10-23T21:20:46.540Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.311",
+   "fecha": "2026-10-26T19:47:57.395Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.312",
+   "fecha": "2026-10-27T18:36:10.160Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.314",
+   "fecha": "2026-10-30T00:12:56.911Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.315",
+   "fecha": "2026-10-30T21:05:24.080Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.316",
+   "fecha": "2026-10-31T00:42:05.743Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.317",
+   "fecha": "2026-11-02T23:57:53.069Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.318",
+   "fecha": "2026-11-03T21:55:17.247Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.319",
+   "fecha": "2026-11-06T00:58:56.366Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.321",
+   "fecha": "2026-11-09T19:02:47.641Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.322",
+   "fecha": "2026-11-10T01:58:41.811Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.323",
+   "fecha": "2026-11-12T20:29:28.626Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.324",
+   "fecha": "2026-11-13T18:42:36.300Z",
+   "enChangelog": false
+  },
+  {
+   "version": "2.1.325",
+   "fecha": "2026-11-13T20:07:25.823Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.326",
+   "fecha": "2026-11-16T18:43:39.005Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.327",
+   "fecha": "2026-11-17T20:33:19.976Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.328",
+   "fecha": "2026-11-18T23:09:39.159Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.329",
+   "fecha": "2026-11-19T18:40:25.219Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.330",
+   "fecha": "2026-11-20T19:16:01.070Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.331",
+   "fecha": "2026-11-23T18:36:26.468Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.332",
+   "fecha": "2026-11-24T22:06:38.097Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.333",
+   "fecha": "2026-11-30T19:04:51.467Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.334",
+   "fecha": "2026-12-01T18:55:49.579Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.335",
+   "fecha": "2026-12-02T21:54:01.311Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.336",
+   "fecha": "2026-12-03T18:09:26.098Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.337",
+   "fecha": "2026-12-04T17:10:04.750Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.339",
+   "fecha": "2026-12-07T19:41:41.406Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.340",
+   "fecha": "2026-12-08T20:08:00.173Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.341",
+   "fecha": "2026-12-09T18:20:46.534Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.345",
+   "fecha": "2026-12-10T19:01:30.239Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.346",
+   "fecha": "2026-12-11T18:45:41.515Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.347",
+   "fecha": "2026-12-14T17:01:17.947Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.348",
+   "fecha": "2026-12-15T17:10:04.356Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.349",
+   "fecha": "2026-12-16T15:17:50.010Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.350",
+   "fecha": "2026-12-16T19:16:30.877Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.351",
+   "fecha": "2026-12-16T22:48:43.441Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.352",
+   "fecha": "2026-12-17T15:32:57.374Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.353",
+   "fecha": "2026-12-18T17:37:34.129Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.354",
+   "fecha": "2026-12-21T18:16:34.665Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.355",
+   "fecha": "2026-12-22T05:44:20.272Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.356",
+   "fecha": "2026-12-22T18:39:24.378Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.357",
+   "fecha": "2026-12-23T02:55:03.622Z",
+   "enChangelog": true
+  },
+  {
+   "version": "2.1.358",
+   "fecha": "2026-12-24T03:45:46.127Z",
+   "enChangelog": true
+  }
+ ],
+ "regresiones": [
+  {
+   "origen": "2.1.353",
+   "arreglo": "2.1.354",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "agentes"
+   ],
+   "texto": "Fixed `claude -p --json-schema` and workflow agents with a schema reporting success when the content filter stopped the reply (regression in 2.1.353)"
+  },
+  {
+   "origen": "2.1.353",
+   "arreglo": "2.1.354",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [
+    "linux",
+    "macos"
+   ],
+   "areas": [
+    "instalacion"
+   ],
+   "texto": "Fixed updates through npm failing on Linux and macOS when the home folder's path has a backslash (regression in 2.1.353)"
+  },
+  {
+   "origen": "2.1.349",
+   "arreglo": "2.1.354",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "otra"
+   ],
+   "texto": "Fixed `/code-review --base <branch>` often reviewing that branch instead of your own changes (regression in 2.1.349)"
+  },
+  {
+   "origen": "2.1.347",
+   "arreglo": "2.1.354",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "permisos",
+    "agentes"
+   ],
+   "texto": "Fixed subagents limited to Read, Grep and Glob receiving your recent messages in auto mode (regression in 2.1.347)"
+  },
+  {
+   "origen": "2.1.348",
+   "arreglo": "2.1.354",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [
+    "windows"
+   ],
+   "areas": [
+    "permisos",
+    "comandos"
+   ],
+   "texto": "Windows: Fixed \"EMFILE: too many open files\" errors in auto mode in repositories with hundreds of git worktrees (regression in 2.1.348)"
+  },
+  {
+   "origen": "2.1.353",
+   "arreglo": "2.1.354",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "nube",
+    "comandos"
+   ],
+   "texto": "Self-hosted runner: Fixed `git status`, `git diff` and other git reads failing without workspace trust on a split index, unless `index.sparse` is in use too (regression in 2.1.353)"
+  },
+  {
+   "origen": "2.1.352",
+   "arreglo": "2.1.353",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [
+    "macos"
+   ],
+   "areas": [
+    "permisos"
+   ],
+   "texto": "Fixed an invalid managed `sandbox` value, such as `false`, turning the sandbox on and blocking all sites on macOS (regression in 2.1.352)"
+  },
+  {
+   "origen": "2.1.348",
+   "arreglo": "2.1.353",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "agentes"
+   ],
+   "texto": "Fixed subagents starting in an empty folder after the folder Claude Code was started in is renamed or removed (regression in 2.1.348)"
+  },
+  {
+   "origen": "2.1.348",
+   "arreglo": "2.1.353",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "nube"
+   ],
+   "texto": "Fixed `--teleport` refusing to switch to a cloud session's branch after a push from elsewhere, such as GitHub's Update branch: it now takes the session's own last commit (regression in 2.1.348)"
+  },
+  {
+   "origen": "2.1.348",
+   "arreglo": "2.1.353",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": true,
+   "sistemas": [
+    "windows"
+   ],
+   "areas": [
+    "comandos",
+    "rendimiento"
+   ],
+   "texto": "Windows: Fixed most cases of scripts failing to move files right after you stopped a command in a slow Git repository (regression in 2.1.348)"
+  },
+  {
+   "origen": "2.1.352",
+   "arreglo": "2.1.353",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "nube",
+    "proveedores",
+    "permisos"
+   ],
+   "texto": "Self-hosted runner: Fixed auto mode sessions moving to an older model behind a gateway that answers their safety check with a 403 (regression in 2.1.352)"
+  },
+  {
+   "origen": "2.1.337",
+   "arreglo": "2.1.353",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "editor"
+   ],
+   "texto": "[VSCode] Fixed Claude on models before Opus 4.8 sometimes repeating an edit because of an editor error that the edit had already fixed (regression in 2.1.337)"
+  },
+  {
+   "origen": "2.1.349",
+   "arreglo": "2.1.352",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "extensiones"
+   ],
+   "texto": "Fixed Claude in Chrome replacing a page you were filling in more often than before when you asked for another website after `/compact` (regression in 2.1.349)"
+  },
+  {
+   "origen": "2.1.349",
+   "arreglo": "2.1.352",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "permisos",
+    "comandos"
+   ],
+   "texto": "Fixed git commands asking every time below a home folder that is a git repository: the prompt now names a command that lets you trust that repository and end the questions (regression in 2.1.349)"
+  },
+  {
+   "origen": "2.1.348",
+   "arreglo": "2.1.352",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "comandos"
+   ],
+   "texto": "Fixed `builtin: not found` lines in Bash output when `CLAUDE_CODE_SHELL` is a wrapper script that starts a plain `sh` (regression in 2.1.348)"
+  },
+  {
+   "origen": "2.1.333",
+   "arreglo": "2.1.352",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "permisos",
+    "comandos"
+   ],
+   "texto": "Fixed Bash commands that set a shell variable, such as `X=1; ls`, briefly asking for permission (or being refused with `-p`) early in a session (regression in 2.1.333)"
+  },
+  {
+   "origen": "2.1.349",
+   "arreglo": "2.1.352",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "editor"
+   ],
+   "texto": "[VSCode] Fixed \"string not found\" after changing a proposed edit of text with direction marks, such as Hebrew or Arabic (regression in 2.1.349)"
+  },
+  {
+   "origen": "2.1.347",
+   "arreglo": "2.1.349",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "permisos",
+    "comandos"
+   ],
+   "texto": "Fixed Bash commands over 10,000 characters being blocked or asked about because a quoted heredoc, such as a commit message, mentions a command in your `deny` or `ask` rules (regression in 2.1.347)"
+  },
+  {
+   "origen": "2.1.348",
+   "arreglo": "2.1.349",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "proveedores"
+   ],
+   "texto": "Fixed messages failing on Amazon Bedrock and Google Cloud's Agent Platform when no Opus model was available and `deniedModels` blocked Sonnet (regression in 2.1.348)"
+  },
+  {
+   "origen": "2.1.348",
+   "arreglo": "2.1.349",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [
+    "linux",
+    "macos"
+   ],
+   "areas": [
+    "permisos",
+    "comandos"
+   ],
+   "texto": "Fixed `$PWD` in double-quoted shell aliases expanding to `/` with the sandbox on (macOS and Linux). It's now an empty folder; for the current folder, use single quotes (regression in 2.1.348)"
+  },
+  {
+   "origen": "2.1.347",
+   "arreglo": "2.1.349",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "editor"
+   ],
+   "texto": "Fixed Claude sometimes ignoring a request typed right after a pasted email that ends in a quoted line, in the desktop app and VS Code (regression in 2.1.347)"
+  },
+  {
+   "origen": "2.1.347",
+   "arreglo": "2.1.349",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [
+    "macos"
+   ],
+   "areas": [
+    "permisos"
+   ],
+   "texto": "macOS: Fixed a repeated permission dialog about `rm` on managed Macs that block programs in the home folder (regression in 2.1.347)"
+  },
+  {
+   "origen": "2.1.347",
+   "arreglo": "2.1.348",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "extensiones"
+   ],
+   "texto": "Fixed some HTTP MCP servers losing their tools after a short network loss (regression in 2.1.347)"
+  },
+  {
+   "origen": "2.1.347",
+   "arreglo": "2.1.348",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "proveedores"
+   ],
+   "texto": "Fixed every message failing on newer models behind a gateway or cloud proxy that refuses a new beta header with a 403 naming it (regression in 2.1.347)"
+  },
+  {
+   "origen": "2.1.346",
+   "arreglo": "2.1.348",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "permisos",
+    "extensiones"
+   ],
+   "texto": "Fixed auto mode refusing Claude's first edit to common project files, such as `package.json`, just because your `PreToolUse` or `PermissionRequest` hooks mention them (regression in 2.1.346)"
+  },
+  {
+   "origen": "2.1.347",
+   "arreglo": "2.1.348",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "proveedores",
+    "permisos"
+   ],
+   "texto": "Fixed auto mode behind a gateway sending a message up to 13 times when the gateway refuses it with an unexplained 400 or 422 later in a session (regression in 2.1.347)"
+  },
+  {
+   "origen": "2.1.347",
+   "arreglo": "2.1.348",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "proveedores",
+    "permisos",
+    "conversaciones"
+   ],
+   "texto": "Fixed resumed sessions outside auto mode failing with a 400 at every message when a non-Claude model behind a gateway requires its earlier thinking (regression in 2.1.347)"
+  },
+  {
+   "origen": "2.1.347",
+   "arreglo": "2.1.348",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "nube",
+    "agentes",
+    "cuenta"
+   ],
+   "texto": "Remote Control: Fixed deleting a background session sometimes signing you out when your login had expired (regression in 2.1.347)"
+  },
+  {
+   "origen": "2.1.346",
+   "arreglo": "2.1.347",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [
+    "macos"
+   ],
+   "areas": [
+    "permisos",
+    "rendimiento"
+   ],
+   "texto": "macOS: Fixed sandboxed commands taking minutes to start on network and cloud drives when a wildcard `Read` deny rule is set (regression in 2.1.346)"
+  },
+  {
+   "origen": "2.1.340",
+   "arreglo": "2.1.341",
+   "tipo": "fechada",
+   "forma": "since X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "proveedores"
+   ],
+   "texto": "Fixed Vertex requests being refused since 2.1.340 when your credential file names your own token service; if they still are, set `CLAUDE_CODE_GOOGLE_CREDENTIAL_HOSTS` to its host in the environment"
+  },
+  {
+   "origen": "2.1.339",
+   "arreglo": "2.1.340",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "extensiones",
+    "instalacion"
+   ],
+   "texto": "Fixed some plugins being turned off by an update (regression in 2.1.339)"
+  },
+  {
+   "origen": "2.1.333",
+   "arreglo": "2.1.337",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "permisos",
+    "conversaciones",
+    "instalacion"
+   ],
+   "texto": "Fixed launches stopping when `--allowedTools` or `--tools` held an old tool name or a bare `*`, and the resume command printed at exit being refused for some lists (regression in 2.1.333)"
+  },
+  {
+   "origen": "2.1.335",
+   "arreglo": "2.1.336",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "otra"
+   ],
+   "texto": "Fixed a rare case where a session stopped answering prompts without showing an error (regression in 2.1.335)"
+  },
+  {
+   "origen": "2.1.333",
+   "arreglo": "2.1.334",
+   "tipo": "fechada",
+   "forma": "again in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "agentes"
+   ],
+   "texto": "Fixed subagents in Code Mode failing again in 2.1.333 with \"Agent stalled\" and losing their command when a script ran for more than 10 minutes"
+  },
+  {
+   "origen": "2.1.327",
+   "arreglo": "2.1.328",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "proveedores",
+    "agentes"
+   ],
+   "texto": "Fixed effort being turned off for a subagent's model for the session if Bedrock, Google Cloud's Agent Platform or Foundry refused its progress summary's effort setting (regression in 2.1.327)"
+  },
+  {
+   "origen": "2.1.302",
+   "arreglo": "2.1.321",
+   "tipo": "fechada",
+   "forma": "as before X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "otra"
+   ],
+   "texto": "Fixed a turn ending with \"API Error: EPROTO: The TLS handshake failed\" when the connection broke partway through a reply; the partial reply is kept or the request is retried, as before 2.1.302"
+  },
+  {
+   "origen": "2.1.314",
+   "arreglo": "2.1.318",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "conversaciones"
+   ],
+   "texto": "Fixed `--continue` sometimes losing the earlier conversation after a malformed tool call's retries ran out (regression in 2.1.314)"
+  },
+  {
+   "origen": "2.1.304",
+   "arreglo": "2.1.305",
+   "tipo": "declarada",
+   "forma": "X regression",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "proveedores"
+   ],
+   "texto": "Fixed every request failing on Vertex, Bedrock and other providers when the endpoint or a gateway rejects tool search, and behind gateways with ToolSearch disallowed or left out of `--tools` (a 2.1.304 regression): Claude Code now retries without it"
+  },
+  {
+   "origen": "2.1.300",
+   "arreglo": "2.1.305",
+   "tipo": "declarada",
+   "forma": "X regression",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "nube"
+   ],
+   "texto": "Self-hosted runner: Fixed a start script that shares only its stdout with the runner or orchestrator failing with `Resource temporarily unavailable` when `TERM` is set (a 2.1.300 regression)"
+  },
+  {
+   "origen": "2.1.296",
+   "arreglo": "2.1.305",
+   "tipo": "fechada",
+   "forma": "since X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "nube",
+    "comandos"
+   ],
+   "texto": "Self-hosted runner: Fixed repository access failing since 2.1.296 when a git credential helper or askpass program reads its settings through `GIT_CONFIG`"
+  },
+  {
+   "origen": "2.1.292",
+   "arreglo": "2.1.300",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "nube"
+   ],
+   "texto": "[Cloud sessions] Fixed \"Allow for this task\" missing from Cowork's approval prompts for connector tools where an organization turns off \"Always allow\" (regression in 2.1.292)"
+  },
+  {
+   "origen": "2.1.296",
+   "arreglo": "2.1.299",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "nube",
+    "extensiones"
+   ],
+   "texto": "Fixed Edit and Retry in Cowork and claude.ai cloud sessions failing on a message stopped while its `UserPromptSubmit` or mod `prompt.submit` hooks were still running (regression in 2.1.296)"
+  },
+  {
+   "origen": "2.1.296",
+   "arreglo": "2.1.299",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "conversaciones"
+   ],
+   "texto": "Fixed a regression in 2.1.296 where cloud and headless sessions could run an approved tool call twice if a new message arrived as the session resumed after a restart"
+  },
+  {
+   "origen": "2.1.295",
+   "arreglo": "2.1.296",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "proveedores",
+    "cuenta"
+   ],
+   "texto": "Fixed a saved Claude apps gateway sign-in being ignored on machines whose managed settings set `forceLoginMethod` to `gateway` with no `forceLoginGatewayUrl` (regression in 2.1.295)"
+  },
+  {
+   "origen": "2.1.290",
+   "arreglo": "2.1.291",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "nube",
+    "permisos"
+   ],
+   "texto": "Fixed a regression in 2.1.290 where cloud sessions could drop answers to permission prompts"
+  },
+  {
+   "origen": "2.1.288",
+   "arreglo": "2.1.291",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "conversaciones"
+   ],
+   "texto": "Fixed a regression in 2.1.288 where the last messages of a session could be lost when quitting"
+  },
+  {
+   "origen": "2.1.285",
+   "arreglo": "2.1.290",
+   "tipo": "fechada",
+   "forma": "since X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "editor",
+    "permisos",
+    "rendimiento"
+   ],
+   "texto": "Fixed slow or failed startup since 2.1.285 under SDK hosts such as the VS Code extension when managed settings deny reads of many paths on a slow filesystem (notably Windows drives under WSL)"
+  },
+  {
+   "origen": "2.1.283",
+   "arreglo": "2.1.285",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "nube",
+    "rendimiento"
+   ],
+   "texto": "Fixed the first reply in cloud sessions arriving tens of milliseconds late, a regression in 2.1.283"
+  },
+  {
+   "origen": "2.1.275",
+   "arreglo": "2.1.276",
+   "tipo": "declarada",
+   "forma": "X regression",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "proveedores"
+   ],
+   "texto": "Fixed every request failing with `400 … Input tag 'advisor_20260301'` when `ANTHROPIC_BASE_URL` points at a proxy or gateway (2.1.275 regression)"
+  },
+  {
+   "origen": "2.1.269",
+   "arreglo": "2.1.275",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "editor",
+    "conversaciones"
+   ],
+   "texto": "[VSCode] Fixed renaming a running session reverting to the generated name (regression in 2.1.269)"
+  },
+  {
+   "origen": "2.1.269",
+   "arreglo": "2.1.270",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "permisos",
+    "comandos"
+   ],
+   "texto": "Fixed read-only git commands in Bash unexpectedly asking for permission after a session had been running for a while (regression in 2.1.269)"
+  },
+  {
+   "origen": "2.1.247",
+   "arreglo": "2.1.269",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "terminal"
+   ],
+   "texto": "Fixed F1/F2/F4 not working in kitty-protocol terminals and Delete in st, Alt+arrows acting as Escape in rxvt-unicode, and Shift+punctuation typing the unshifted key in WezTerm (regression in 2.1.247)"
+  },
+  {
+   "origen": "2.1.265",
+   "arreglo": "2.1.268",
+   "tipo": "fechada",
+   "forma": "since X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "proveedores"
+   ],
+   "texto": "Fixed every turn failing with HTTP 400 on third-party Anthropic-compatible endpoints (`ANTHROPIC_BASE_URL`) since 2.1.265: a regex in the Artifact tool's input schema that those endpoints reject"
+  },
+  {
+   "origen": "2.1.265",
+   "arreglo": "2.1.266",
+   "tipo": "declarada",
+   "forma": "X regression",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "proveedores",
+    "cuenta"
+   ],
+   "texto": "Fixed a 2.1.265 regression affecting LLM-gateway and proxy setups: the undocumented `CLAUDE_CODE_USE_GATEWAY` environment variable, previously ignored unless `ANTHROPIC_BASE_URL` and `ANTHROPIC_AUTH_TOKEN` were both set, began forcing Cloud-gateway sign-in on its own in 2.1.265, so configurations that set it alongside an API key, `apiKeyHelper`, or custom auth headers failed every request with \"Not signed in to the Cloud gateway\". The variable on its own is ignored again; no configuration change is needed"
+  },
+  {
+   "origen": "2.1.255",
+   "arreglo": "2.1.258",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [
+    "macos"
+   ],
+   "areas": [
+    "instalacion"
+   ],
+   "texto": "Fixed Claude Code failing to launch on macOS 12 (Monterey), a regression introduced in 2.1.255"
+  },
+  {
+   "origen": "2.1.232",
+   "arreglo": "2.1.243",
+   "tipo": "fechada",
+   "forma": "after the X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "otra"
+   ],
+   "texto": "Fixed cross-session messaging silently turning off inside user namespaces and rootless containers after the 2.1.232 socket-directory hardening"
+  },
+  {
+   "origen": "2.1.232",
+   "arreglo": "2.1.239",
+   "tipo": "declarada",
+   "forma": "X regression",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "nube",
+    "conversaciones"
+   ],
+   "texto": "Fixed runaway session-title syncing to Remote Control when two Claude Code processes shared one background job's state (2.1.232 regression); title updates are now deduplicated and rate-limited"
+  },
+  {
+   "origen": "2.1.229",
+   "arreglo": "2.1.236",
+   "tipo": "fechada",
+   "forma": "since X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "extensiones",
+    "agentes",
+    "terminal"
+   ],
+   "texto": "Fixed clipboard copy, background housekeeping, background sessions, and local MCP logs breaking after the directory a session had switched into was removed (since 2.1.229)"
+  },
+  {
+   "origen": "2.1.234",
+   "arreglo": "2.1.236",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "comandos"
+   ],
+   "texto": "Fixed unhandled promise rejections when a subprocess fails to start, for example `powershell.exe` on WSL with Windows interop disabled (regression in 2.1.234)"
+  },
+  {
+   "origen": "2.1.229",
+   "arreglo": "2.1.236",
+   "tipo": "fechada",
+   "forma": "X+",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "editor",
+    "extensiones"
+   ],
+   "texto": "Fixed skills hot-reload in SDK/VS Code sessions raising an error on every skills change after the session's working directory was deleted (2.1.229+)"
+  },
+  {
+   "origen": "2.1.232",
+   "arreglo": "2.1.233",
+   "tipo": "declarada",
+   "forma": "X regression",
+   "parcial": false,
+   "sistemas": [
+    "windows"
+   ],
+   "areas": [
+    "permisos",
+    "comandos"
+   ],
+   "texto": "Windows: fixed auto mode repeatedly stopping for manual approval on ordinary `cd <dir> && <command> > file` Bash commands (a 2.1.232 regression)"
+  },
+  {
+   "origen": "2.1.227",
+   "arreglo": "2.1.232",
+   "tipo": "declarada",
+   "forma": "regressed in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "nube",
+    "conversaciones",
+    "cuenta"
+   ],
+   "texto": "Remote Control: resuming a conversation whose session was deleted from claude.ai or the app now starts a replacement instead of failing with a message about your login (regressed in v2.1.227)"
+  },
+  {
+   "origen": "2.1.181",
+   "arreglo": "2.1.214",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "extensiones"
+   ],
+   "texto": "Fixed plugins enabled via the `--settings` CLI flag not loading (regression since v2.1.181)"
+  },
+  {
+   "origen": null,
+   "arreglo": "2.1.211",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "proveedores",
+    "rendimiento"
+   ],
+   "texto": "Fixed a prompt-caching regression on Bedrock, Vertex, Mantle, and Foundry that billed the trailing system context block as fresh input tokens on every request."
+  },
+  {
+   "origen": "2.1.207",
+   "arreglo": "2.1.208",
+   "tipo": "declarada",
+   "forma": "X regression",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "proveedores",
+    "cuenta"
+   ],
+   "texto": "Fixed Bedrock auth failing with \"Session token not found or invalid\" for AWS SSO profiles whose sso_region differs from the Bedrock region (2.1.207 regression)"
+  },
+  {
+   "origen": "2.1.203",
+   "arreglo": "2.1.205",
+   "tipo": "fechada",
+   "forma": "X+",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "nube",
+    "agentes",
+    "cuenta"
+   ],
+   "texto": "Fixed Cowork VM-mode local-agent sessions failing to start with \"Not logged in · Please run /login\" on CLI 2.1.203+"
+  },
+  {
+   "origen": "2.1.196",
+   "arreglo": "2.1.203",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [
+    "macos"
+   ],
+   "areas": [
+    "agentes",
+    "rendimiento"
+   ],
+   "texto": "Fixed opening or switching background agent sessions on macOS stalling for 15–20 seconds due to a false low-memory detection (regression in 2.1.196)"
+  },
+  {
+   "origen": null,
+   "arreglo": "2.1.203",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "rendimiento"
+   ],
+   "texto": "Fixed a memory and per-turn CPU regression in interactive sessions: the context-usage indicator no longer re-analyzes the entire transcript after every turn"
+  },
+  {
+   "origen": "2.1.196",
+   "arreglo": "2.1.199",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [
+    "macos"
+   ],
+   "areas": [
+    "agentes"
+   ],
+   "texto": "Fixed background agents failing to cold-start over SSH on macOS with \"Could not switch to audit session\" (regression in 2.1.196)"
+  },
+  {
+   "origen": null,
+   "arreglo": "2.1.196",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "agentes",
+    "terminal"
+   ],
+   "texto": "Fixed Esc Esc at an idle prompt not opening the rewind menu (regression); use Ctrl+C or Ctrl+X Ctrl+K to stop background agents"
+  },
+  {
+   "origen": "2.1.169",
+   "arreglo": "2.1.181",
+   "tipo": "declarada",
+   "forma": "introduced in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "extensiones",
+    "rendimiento",
+    "instalacion"
+   ],
+   "texto": "Fixed a startup regression (~120ms per launch in fresh environments, introduced in 2.1.169): the first prompt no longer waits for the managed-settings fetch when no MCP servers are configured"
+  },
+  {
+   "origen": "2.1.172",
+   "arreglo": "2.1.179",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [
+    "wsl"
+   ],
+   "areas": [
+    "editor",
+    "terminal"
+   ],
+   "texto": "Fixed mouse-wheel scrolling in WSL2 under Windows Terminal and VS Code (regression in 2.1.172)"
+  },
+  {
+   "origen": "2.1.161",
+   "arreglo": "2.1.169",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [
+    "windows"
+   ],
+   "areas": [
+    "extensiones",
+    "rendimiento"
+   ],
+   "texto": "Fixed `claude -p` being slow or appearing to hang on Windows while waiting for the slash-command/skill scan (regression in 2.1.161)"
+  },
+  {
+   "origen": "2.1.154",
+   "arreglo": "2.1.163",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "permisos",
+    "comandos"
+   ],
+   "texto": "Fixed bash commands failing under bazel and EDR-protected Go workflows: `$TMPDIR` was overridden to `/tmp/claude-{uid}` for all commands instead of only sandboxed ones (regression in 2.1.154)"
+  },
+  {
+   "origen": "2.1.146",
+   "arreglo": "2.1.161",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "proveedores"
+   ],
+   "texto": "Fixed `forceLoginOrgUUID`/`forceLoginMethod` managed-settings policies blocking third-party provider sessions (Bedrock, Vertex, Foundry, Mantle) alongside the org pin (regression in 2.1.146)"
+  },
+  {
+   "origen": "2.1.153",
+   "arreglo": "2.1.157",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "agentes",
+    "terminal"
+   ],
+   "texto": "Fixed copy-on-select in `claude agents` not reaching the system clipboard inside tmux with `set-clipboard on` (regression in 2.1.153)"
+  },
+  {
+   "origen": "2.1.147",
+   "arreglo": "2.1.153",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "extensiones"
+   ],
+   "texto": "Fixed stateful MCP servers without the optional GET SSE stream reconnect-looping on `tools/list` (regression in v2.1.147)"
+  },
+  {
+   "origen": null,
+   "arreglo": "2.1.153",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "proveedores",
+    "cuenta"
+   ],
+   "texto": "Fixed a regression where a custom API gateway could receive the user's Anthropic OAuth credential instead of the gateway's own token"
+  },
+  {
+   "origen": "2.1.147",
+   "arreglo": "2.1.148",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "comandos"
+   ],
+   "texto": "Fixed the Bash tool returning exit code 127 on every command for some users (a regression introduced in 2.1.147)"
+  },
+  {
+   "origen": "2.1.143",
+   "arreglo": "2.1.144",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [
+    "macos"
+   ],
+   "areas": [
+    "agentes"
+   ],
+   "texto": "Fixed macOS background sessions crashing with \"exit 1 before init\" when the project lives under a Full Disk Access-protected folder (regression in 2.1.143)"
+  },
+  {
+   "origen": "2.1.129",
+   "arreglo": "2.1.144",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "proveedores",
+    "terminal"
+   ],
+   "texto": "Fixed Bedrock and Vertex users unable to select \"Opus (1M context)\" from the `/model` picker (regression in v2.1.129)"
+  },
+  {
+   "origen": "2.1.141",
+   "arreglo": "2.1.144",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "permisos",
+    "extensiones"
+   ],
+   "texto": "Fixed Skill tool failing with permission error in headless mode (regression in v2.1.141)"
+  },
+  {
+   "origen": "2.1.136",
+   "arreglo": "2.1.141",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "terminal"
+   ],
+   "texto": "Fixed markdown tables with cell wrapping falling back to the vertical key-value layout instead of rendering as a bordered grid (regression in 2.1.136)"
+  },
+  {
+   "origen": null,
+   "arreglo": "2.1.140",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "extensiones"
+   ],
+   "texto": "Fixed a regression in settings hot-reload where symlinked settings files caused misattributed change events and spurious `ConfigChange` hooks"
+  },
+  {
+   "origen": "2.1.122",
+   "arreglo": "2.1.129",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "agentes"
+   ],
+   "texto": "Fixed agent panel below the prompt being hidden when subagents are running (regression in 2.1.122)"
+  },
+  {
+   "origen": "2.1.105",
+   "arreglo": "2.1.120",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "extensiones",
+    "terminal"
+   ],
+   "texto": "Fixed pressing Esc during a stdio MCP tool call closing the entire server connection (regression in 2.1.105)"
+  },
+  {
+   "origen": "2.1.105",
+   "arreglo": "2.1.110",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "extensiones"
+   ],
+   "texto": "Fixed stdio MCP servers that print stray non-JSON lines to stdout being disconnected on the first stray line (regression in 2.1.105)"
+  },
+  {
+   "origen": "2.1.105",
+   "arreglo": "2.1.108",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "terminal",
+    "cuenta"
+   ],
+   "texto": "Fixed paste not working in the `/login` code prompt (regression in 2.1.105)"
+  },
+  {
+   "origen": "2.1.100",
+   "arreglo": "2.1.105",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "terminal"
+   ],
+   "texto": "Fixed alt+enter not inserting a newline in terminals using ESC-prefix alt encoding, and Ctrl+J not inserting a newline (regression in 2.1.100)"
+  },
+  {
+   "origen": "2.1.94",
+   "arreglo": "2.1.96",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "proveedores"
+   ],
+   "texto": "Fixed Bedrock requests failing with `403 \"Authorization header is missing\"` when using `AWS_BEARER_TOKEN_BEDROCK` or `CLAUDE_CODE_SKIP_BEDROCK_AUTH` (regression in 2.1.94)"
+  },
+  {
+   "origen": "2.1.69",
+   "arreglo": "2.1.90",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "extensiones",
+    "agentes",
+    "conversaciones",
+    "rendimiento"
+   ],
+   "texto": "Fixed `--resume` causing a full prompt-cache miss on the first request for users with deferred tools, MCP servers, or custom agents (regression since v2.1.69)"
+  },
+  {
+   "origen": "2.1.83",
+   "arreglo": "2.1.86",
+   "tipo": "fechada",
+   "forma": "since X",
+   "parcial": false,
+   "sistemas": [
+    "linux",
+    "macos"
+   ],
+   "areas": [
+    "permisos",
+    "extensiones"
+   ],
+   "texto": "Fixed official marketplace plugin scripts failing with \"Permission denied\" on macOS/Linux since v2.1.83"
+  },
+  {
+   "origen": null,
+   "arreglo": "2.1.86",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "terminal"
+   ],
+   "texto": "Fixed a regression where pressing Enter after clicking could leave the transcript blank until the response arrived"
+  },
+  {
+   "origen": null,
+   "arreglo": "2.1.83",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "extensiones",
+    "rendimiento"
+   ],
+   "texto": "Fixed a startup regression where Claude Code would wait ~3s for claude.ai MCP config fetch before proceeding"
+  },
+  {
+   "origen": "2.1.78",
+   "arreglo": "2.1.81",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [
+    "windows"
+   ],
+   "areas": [
+    "editor",
+    "comandos"
+   ],
+   "texto": "[VSCode] Fixed Windows PATH inheritance for Bash tool when using Git Bash (regression in v2.1.78)"
+  },
+  {
+   "origen": null,
+   "arreglo": "2.1.70",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "terminal",
+    "rendimiento"
+   ],
+   "texto": "Fixed a performance regression in the `AskUserQuestion` preview dialog that re-ran markdown rendering on every keystroke in the notes input"
+  },
+  {
+   "origen": null,
+   "arreglo": "2.1.69",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [
+    "macos"
+   ],
+   "areas": [
+    "extensiones",
+    "terminal",
+    "rendimiento",
+    "cuenta"
+   ],
+   "texto": "Fixed UI frame drops on macOS when using MCP servers with OAuth (regression from 2.1.x)"
+  },
+  {
+   "origen": "2.1.63",
+   "arreglo": "2.1.69",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "editor",
+    "terminal"
+   ],
+   "texto": "[VSCode] Fixed RTL text (Arabic, Hebrew, Persian) rendering reversed in the chat panel (regression in v2.1.63)"
+  },
+  {
+   "origen": null,
+   "arreglo": "2.1.62",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "rendimiento"
+   ],
+   "texto": "Fixed prompt suggestion cache regression that reduced cache hit rates"
+  },
+  {
+   "origen": null,
+   "arreglo": "2.1.50",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "rendimiento"
+   ],
+   "texto": "Fixed prompt suggestion cache regression that reduced cache hit rates"
+  },
+  {
+   "origen": null,
+   "arreglo": "2.1.49",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "rendimiento"
+   ],
+   "texto": "Fixed prompt suggestion cache regression that reduced cache hit rates."
+  },
+  {
+   "origen": "2.1.37",
+   "arreglo": "2.1.38",
+   "tipo": "declarada",
+   "forma": "regression in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "editor",
+    "terminal"
+   ],
+   "texto": "Fixed VS Code terminal scroll-to-top regression introduced in 2.1.37"
+  },
+  {
+   "origen": null,
+   "arreglo": "2.1.30",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [
+    "windows"
+   ],
+   "areas": [
+    "comandos"
+   ],
+   "texto": "Fixed a regression where Windows users with a `.bashrc` file could not run bash commands"
+  },
+  {
+   "origen": null,
+   "arreglo": "2.1.14",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "otra"
+   ],
+   "texto": "Fixed a regression where the context window blocking limit was calculated too aggressively, blocking users at ~65% context usage instead of the intended ~98%"
+  },
+  {
+   "origen": null,
+   "arreglo": "2.0.51",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "rendimiento"
+   ],
+   "texto": "Fixed performance regression"
+  },
+  {
+   "origen": null,
+   "arreglo": "2.0.9",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "comandos"
+   ],
+   "texto": "Fix regression where bash backgrounding stopped working"
+  },
+  {
+   "origen": "1.0.45",
+   "arreglo": "1.0.48",
+   "tipo": "fechada",
+   "forma": "bug in X",
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "rendimiento",
+    "instalacion"
+   ],
+   "texto": "Fixed a bug in v1.0.45 where the app would sometimes freeze on launch"
+  },
+  {
+   "origen": null,
+   "arreglo": "1.0.8",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "permisos"
+   ],
+   "texto": "Fixed a regression where search tools unnecessarily asked for permissions"
+  },
+  {
+   "origen": null,
+   "arreglo": "0.2.108",
+   "tipo": "declarada",
+   "forma": null,
+   "parcial": false,
+   "sistemas": [],
+   "areas": [
+    "cuenta"
+   ],
+   "texto": "Fixed a regression in /cost reporting"
+  }
+ ],
+ "sha256Changelog": "41c273f528b08b5d5528e87f5e6d8d93bfc62d5b9a9746b506e28a756debc294"
+}

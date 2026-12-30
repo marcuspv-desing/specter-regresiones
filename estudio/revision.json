@@ -1,0 +1,1174 @@
+[
+ {
+  "arreglo": "2.1.354",
+  "origen": "2.1.353",
+  "sistemas": [],
+  "inicio": "Fixed `claude -p --json-schema` and workflow agents with a schema reporting success when t",
+  "primeraVersion": {
+   "origen": "2.1.353",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.354",
+  "origen": "2.1.353",
+  "sistemas": [
+   "linux",
+   "macos"
+  ],
+  "inicio": "Fixed updates through npm failing on Linux and macOS when the home folder's path has a bac",
+  "primeraVersion": {
+   "origen": "2.1.353",
+   "sistemas": [
+    "linux",
+    "macos"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.354",
+  "origen": "2.1.349",
+  "sistemas": [],
+  "inicio": "Fixed `/code-review --base <branch>` often reviewing that branch instead of your own chang",
+  "primeraVersion": {
+   "origen": "2.1.349",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.354",
+  "origen": "2.1.347",
+  "sistemas": [],
+  "inicio": "Fixed subagents limited to Read, Grep and Glob receiving your recent messages in auto mode",
+  "primeraVersion": {
+   "origen": "2.1.347",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.354",
+  "origen": "2.1.348",
+  "sistemas": [
+   "windows"
+  ],
+  "inicio": "Windows: Fixed \"EMFILE: too many open files\" errors in auto mode in repositories with hund",
+  "primeraVersion": {
+   "origen": "2.1.348",
+   "sistemas": [
+    "windows"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.354",
+  "origen": "2.1.353",
+  "sistemas": [],
+  "inicio": "Self-hosted runner: Fixed `git status`, `git diff` and other git reads failing without wor",
+  "primeraVersion": {
+   "origen": "2.1.353",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.353",
+  "origen": "2.1.352",
+  "sistemas": [
+   "macos"
+  ],
+  "inicio": "Fixed an invalid managed `sandbox` value, such as `false`, turning the sandbox on and bloc",
+  "primeraVersion": {
+   "origen": "2.1.352",
+   "sistemas": [
+    "macos"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.353",
+  "origen": "2.1.348",
+  "sistemas": [],
+  "inicio": "Fixed subagents starting in an empty folder after the folder Claude Code was started in is",
+  "primeraVersion": {
+   "origen": "2.1.348",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.353",
+  "origen": "2.1.348",
+  "sistemas": [],
+  "inicio": "Fixed `--teleport` refusing to switch to a cloud session's branch after a push from elsewh",
+  "primeraVersion": {
+   "origen": "2.1.348",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.353",
+  "origen": "2.1.348",
+  "sistemas": [
+   "windows"
+  ],
+  "inicio": "Windows: Fixed most cases of scripts failing to move files right after you stopped a comma",
+  "primeraVersion": {
+   "origen": "2.1.348",
+   "sistemas": [
+    "windows"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.353",
+  "origen": "2.1.352",
+  "sistemas": [],
+  "inicio": "Self-hosted runner: Fixed auto mode sessions moving to an older model behind a gateway tha",
+  "primeraVersion": {
+   "origen": "2.1.352",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.353",
+  "origen": "2.1.337",
+  "sistemas": [],
+  "inicio": "[VSCode] Fixed Claude on models before Opus 4.8 sometimes repeating an edit because of an ",
+  "primeraVersion": {
+   "origen": "2.1.337",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.352",
+  "origen": "2.1.349",
+  "sistemas": [],
+  "inicio": "Fixed Claude in Chrome replacing a page you were filling in more often than before when yo",
+  "primeraVersion": {
+   "origen": "2.1.349",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.352",
+  "origen": "2.1.349",
+  "sistemas": [],
+  "inicio": "Fixed git commands asking every time below a home folder that is a git repository: the pro",
+  "primeraVersion": {
+   "origen": "2.1.349",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.352",
+  "origen": "2.1.348",
+  "sistemas": [],
+  "inicio": "Fixed `builtin: not found` lines in Bash output when `CLAUDE_CODE_SHELL` is a wrapper scri",
+  "primeraVersion": {
+   "origen": "2.1.348",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.352",
+  "origen": "2.1.333",
+  "sistemas": [],
+  "inicio": "Fixed Bash commands that set a shell variable, such as `X=1; ls`, briefly asking for permi",
+  "primeraVersion": {
+   "origen": "2.1.333",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.352",
+  "origen": "2.1.349",
+  "sistemas": [],
+  "inicio": "[VSCode] Fixed \"string not found\" after changing a proposed edit of text with direction ma",
+  "primeraVersion": {
+   "origen": "2.1.349",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.349",
+  "origen": "2.1.347",
+  "sistemas": [],
+  "inicio": "Fixed Bash commands over 10,000 characters being blocked or asked about because a quoted h",
+  "primeraVersion": {
+   "origen": "2.1.347",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.349",
+  "origen": "2.1.348",
+  "sistemas": [],
+  "inicio": "Fixed messages failing on Amazon Bedrock and Google Cloud's Agent Platform when no Opus mo",
+  "primeraVersion": {
+   "origen": "2.1.348",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.349",
+  "origen": "2.1.348",
+  "sistemas": [
+   "linux",
+   "macos"
+  ],
+  "inicio": "Fixed `$PWD` in double-quoted shell aliases expanding to `/` with the sandbox on (macOS an",
+  "primeraVersion": {
+   "origen": "2.1.348",
+   "sistemas": [
+    "linux",
+    "macos"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.349",
+  "origen": "2.1.347",
+  "sistemas": [],
+  "inicio": "Fixed Claude sometimes ignoring a request typed right after a pasted email that ends in a ",
+  "primeraVersion": {
+   "origen": "2.1.347",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.349",
+  "origen": "2.1.347",
+  "sistemas": [
+   "macos"
+  ],
+  "inicio": "macOS: Fixed a repeated permission dialog about `rm` on managed Macs that block programs i",
+  "primeraVersion": {
+   "origen": "2.1.347",
+   "sistemas": [
+    "macos"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.348",
+  "origen": "2.1.347",
+  "sistemas": [],
+  "inicio": "Fixed some HTTP MCP servers losing their tools after a short network loss (regression in 2",
+  "primeraVersion": {
+   "origen": "2.1.347",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.348",
+  "origen": "2.1.347",
+  "sistemas": [],
+  "inicio": "Fixed every message failing on newer models behind a gateway or cloud proxy that refuses a",
+  "primeraVersion": {
+   "origen": "2.1.347",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.348",
+  "origen": "2.1.346",
+  "sistemas": [],
+  "inicio": "Fixed auto mode refusing Claude's first edit to common project files, such as `package.jso",
+  "primeraVersion": {
+   "origen": "2.1.346",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.348",
+  "origen": "2.1.347",
+  "sistemas": [],
+  "inicio": "Fixed auto mode behind a gateway sending a message up to 13 times when the gateway refuses",
+  "primeraVersion": {
+   "origen": "2.1.347",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.348",
+  "origen": "2.1.347",
+  "sistemas": [],
+  "inicio": "Fixed resumed sessions outside auto mode failing with a 400 at every message when a non-Cl",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.348",
+  "origen": "2.1.347",
+  "sistemas": [],
+  "inicio": "Remote Control: Fixed deleting a background session sometimes signing you out when your lo",
+  "primeraVersion": {
+   "origen": "2.1.347",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.347",
+  "origen": "2.1.346",
+  "sistemas": [
+   "macos"
+  ],
+  "inicio": "macOS: Fixed sandboxed commands taking minutes to start on network and cloud drives when a",
+  "primeraVersion": {
+   "origen": "2.1.346",
+   "sistemas": [
+    "macos"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.341",
+  "origen": "2.1.340",
+  "sistemas": [],
+  "inicio": "Fixed Vertex requests being refused since 2.1.340 when your credential file names your own",
+  "primeraVersion": {
+   "origen": "2.1.340",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.340",
+  "origen": "2.1.339",
+  "sistemas": [],
+  "inicio": "Fixed some plugins being turned off by an update (regression in 2.1.339)",
+  "primeraVersion": {
+   "origen": "2.1.339",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.337",
+  "origen": "2.1.333",
+  "sistemas": [],
+  "inicio": "Fixed launches stopping when `--allowedTools` or `--tools` held an old tool name or a bare",
+  "primeraVersion": {
+   "origen": "2.1.333",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.336",
+  "origen": "2.1.335",
+  "sistemas": [],
+  "inicio": "Fixed a rare case where a session stopped answering prompts without showing an error (regr",
+  "primeraVersion": {
+   "origen": "2.1.335",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.334",
+  "origen": "2.1.333",
+  "sistemas": [],
+  "inicio": "Fixed subagents in Code Mode failing again in 2.1.333 with \"Agent stalled\" and losing thei",
+  "primeraVersion": {
+   "origen": "2.1.333",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.328",
+  "origen": "2.1.327",
+  "sistemas": [],
+  "inicio": "Fixed effort being turned off for a subagent's model for the session if Bedrock, Google Cl",
+  "primeraVersion": {
+   "origen": "2.1.327",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.321",
+  "origen": "2.1.302",
+  "sistemas": [],
+  "inicio": "Fixed a turn ending with \"API Error: EPROTO: The TLS handshake failed\" when the connection",
+  "primeraVersion": {
+   "origen": "2.1.302",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.318",
+  "origen": "2.1.314",
+  "sistemas": [],
+  "inicio": "Fixed `--continue` sometimes losing the earlier conversation after a malformed tool call's",
+  "primeraVersion": {
+   "origen": "2.1.314",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.305",
+  "origen": "2.1.304",
+  "sistemas": [],
+  "inicio": "Fixed every request failing on Vertex, Bedrock and other providers when the endpoint or a ",
+  "primeraVersion": {
+   "origen": "2.1.304",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.305",
+  "origen": "2.1.300",
+  "sistemas": [],
+  "inicio": "Self-hosted runner: Fixed a start script that shares only its stdout with the runner or or",
+  "primeraVersion": {
+   "origen": "2.1.300",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.305",
+  "origen": "2.1.296",
+  "sistemas": [],
+  "inicio": "Self-hosted runner: Fixed repository access failing since 2.1.296 when a git credential he",
+  "primeraVersion": {
+   "origen": "2.1.296",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.300",
+  "origen": "2.1.292",
+  "sistemas": [],
+  "inicio": "[Cloud sessions] Fixed \"Allow for this task\" missing from Cowork's approval prompts for co",
+  "primeraVersion": {
+   "origen": "2.1.292",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.299",
+  "origen": "2.1.296",
+  "sistemas": [],
+  "inicio": "Fixed Edit and Retry in Cowork and claude.ai cloud sessions failing on a message stopped w",
+  "primeraVersion": {
+   "origen": "2.1.296",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.299",
+  "origen": "2.1.296",
+  "sistemas": [],
+  "inicio": "Fixed a regression in 2.1.296 where cloud and headless sessions could run an approved tool",
+  "primeraVersion": {
+   "origen": "2.1.296",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.296",
+  "origen": "2.1.295",
+  "sistemas": [],
+  "inicio": "Fixed a saved Claude apps gateway sign-in being ignored on machines whose managed settings",
+  "primeraVersion": {
+   "origen": "2.1.295",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.291",
+  "origen": "2.1.290",
+  "sistemas": [],
+  "inicio": "Fixed a regression in 2.1.290 where cloud sessions could drop answers to permission prompt",
+  "primeraVersion": {
+   "origen": "2.1.290",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.291",
+  "origen": "2.1.288",
+  "sistemas": [],
+  "inicio": "Fixed a regression in 2.1.288 where the last messages of a session could be lost when quit",
+  "primeraVersion": {
+   "origen": "2.1.288",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.290",
+  "origen": "2.1.285",
+  "sistemas": [],
+  "inicio": "Fixed slow or failed startup since 2.1.285 under SDK hosts such as the VS Code extension w",
+  "primeraVersion": {
+   "origen": "2.1.285",
+   "sistemas": [
+    "wsl"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.285",
+  "origen": "2.1.283",
+  "sistemas": [],
+  "inicio": "Fixed the first reply in cloud sessions arriving tens of milliseconds late, a regression i",
+  "primeraVersion": {
+   "origen": "2.1.283",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.276",
+  "origen": "2.1.275",
+  "sistemas": [],
+  "inicio": "Fixed every request failing with `400 … Input tag 'advisor_20260301'` when `ANTHROPIC_BASE",
+  "primeraVersion": {
+   "origen": "2.1.275",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.275",
+  "origen": "2.1.269",
+  "sistemas": [],
+  "inicio": "[VSCode] Fixed renaming a running session reverting to the generated name (regression in 2",
+  "primeraVersion": {
+   "origen": "2.1.269",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.270",
+  "origen": "2.1.269",
+  "sistemas": [],
+  "inicio": "Fixed read-only git commands in Bash unexpectedly asking for permission after a session ha",
+  "primeraVersion": {
+   "origen": "2.1.269",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.269",
+  "origen": "2.1.247",
+  "sistemas": [],
+  "inicio": "Fixed F1/F2/F4 not working in kitty-protocol terminals and Delete in st, Alt+arrows acting",
+  "primeraVersion": {
+   "origen": "2.1.247",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.268",
+  "origen": "2.1.265",
+  "sistemas": [],
+  "inicio": "Fixed every turn failing with HTTP 400 on third-party Anthropic-compatible endpoints (`ANT",
+  "primeraVersion": {
+   "origen": "2.1.265",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.266",
+  "origen": "2.1.265",
+  "sistemas": [],
+  "inicio": "Fixed a 2.1.265 regression affecting LLM-gateway and proxy setups: the undocumented `CLAUD",
+  "primeraVersion": {
+   "origen": "2.1.265",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.258",
+  "origen": "2.1.255",
+  "sistemas": [
+   "macos"
+  ],
+  "inicio": "Fixed Claude Code failing to launch on macOS 12 (Monterey), a regression introduced in 2.1",
+  "primeraVersion": {
+   "origen": "2.1.255",
+   "sistemas": [
+    "macos"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.243",
+  "origen": "2.1.232",
+  "sistemas": [],
+  "inicio": "Fixed cross-session messaging silently turning off inside user namespaces and rootless con",
+  "primeraVersion": {
+   "origen": "2.1.232",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.239",
+  "origen": "2.1.232",
+  "sistemas": [],
+  "inicio": "Fixed runaway session-title syncing to Remote Control when two Claude Code processes share",
+  "primeraVersion": {
+   "origen": "2.1.232",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.236",
+  "origen": "2.1.229",
+  "sistemas": [],
+  "inicio": "Fixed clipboard copy, background housekeeping, background sessions, and local MCP logs bre",
+  "primeraVersion": {
+   "origen": "2.1.229",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.236",
+  "origen": "2.1.234",
+  "sistemas": [],
+  "inicio": "Fixed unhandled promise rejections when a subprocess fails to start, for example `powershe",
+  "primeraVersion": {
+   "origen": "2.1.234",
+   "sistemas": [
+    "wsl"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.236",
+  "origen": "2.1.229",
+  "sistemas": [],
+  "inicio": "Fixed skills hot-reload in SDK/VS Code sessions raising an error on every skills change af",
+  "primeraVersion": {
+   "origen": "2.1.229",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.233",
+  "origen": "2.1.232",
+  "sistemas": [
+   "windows"
+  ],
+  "inicio": "Windows: fixed auto mode repeatedly stopping for manual approval on ordinary `cd <dir> && ",
+  "primeraVersion": {
+   "origen": "2.1.232",
+   "sistemas": [
+    "windows"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.232",
+  "origen": "2.1.227",
+  "sistemas": [],
+  "inicio": "Remote Control: resuming a conversation whose session was deleted from claude.ai or the ap",
+  "primeraVersion": {
+   "origen": "2.1.227",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.214",
+  "origen": "2.1.181",
+  "sistemas": [],
+  "inicio": "Fixed plugins enabled via the `--settings` CLI flag not loading (regression since v2.1.181",
+  "primeraVersion": {
+   "origen": "2.1.181",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.211",
+  "origen": null,
+  "sistemas": [],
+  "inicio": "Fixed a prompt-caching regression on Bedrock, Vertex, Mantle, and Foundry that billed the ",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.208",
+  "origen": "2.1.207",
+  "sistemas": [],
+  "inicio": "Fixed Bedrock auth failing with \"Session token not found or invalid\" for AWS SSO profiles ",
+  "primeraVersion": {
+   "origen": "2.1.207",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.205",
+  "origen": "2.1.203",
+  "sistemas": [],
+  "inicio": "Fixed Cowork VM-mode local-agent sessions failing to start with \"Not logged in · Please ru",
+  "primeraVersion": {
+   "origen": "2.1.203",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.203",
+  "origen": "2.1.196",
+  "sistemas": [
+   "macos"
+  ],
+  "inicio": "Fixed opening or switching background agent sessions on macOS stalling for 15–20 seconds d",
+  "primeraVersion": {
+   "origen": "2.1.196",
+   "sistemas": [
+    "macos"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.203",
+  "origen": null,
+  "sistemas": [],
+  "inicio": "Fixed a memory and per-turn CPU regression in interactive sessions: the context-usage indi",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.199",
+  "origen": "2.1.196",
+  "sistemas": [
+   "macos"
+  ],
+  "inicio": "Fixed background agents failing to cold-start over SSH on macOS with \"Could not switch to ",
+  "primeraVersion": {
+   "origen": "2.1.196",
+   "sistemas": [
+    "macos"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.196",
+  "origen": null,
+  "sistemas": [],
+  "inicio": "Fixed Esc Esc at an idle prompt not opening the rewind menu (regression); use Ctrl+C or Ct",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.181",
+  "origen": "2.1.169",
+  "sistemas": [],
+  "inicio": "Fixed a startup regression (~120ms per launch in fresh environments, introduced in 2.1.169",
+  "primeraVersion": {
+   "origen": "2.1.169",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.179",
+  "origen": "2.1.172",
+  "sistemas": [
+   "wsl"
+  ],
+  "inicio": "Fixed mouse-wheel scrolling in WSL2 under Windows Terminal and VS Code (regression in 2.1.",
+  "primeraVersion": {
+   "origen": "2.1.172",
+   "sistemas": [
+    "wsl"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.169",
+  "origen": "2.1.161",
+  "sistemas": [
+   "windows"
+  ],
+  "inicio": "Fixed `claude -p` being slow or appearing to hang on Windows while waiting for the slash-c",
+  "primeraVersion": {
+   "origen": "2.1.161",
+   "sistemas": [
+    "windows"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.163",
+  "origen": "2.1.154",
+  "sistemas": [],
+  "inicio": "Fixed bash commands failing under bazel and EDR-protected Go workflows: `$TMPDIR` was over",
+  "primeraVersion": {
+   "origen": "2.1.154",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.161",
+  "origen": "2.1.146",
+  "sistemas": [],
+  "inicio": "Fixed `forceLoginOrgUUID`/`forceLoginMethod` managed-settings policies blocking third-part",
+  "primeraVersion": {
+   "origen": "2.1.146",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.157",
+  "origen": "2.1.153",
+  "sistemas": [],
+  "inicio": "Fixed copy-on-select in `claude agents` not reaching the system clipboard inside tmux with",
+  "primeraVersion": {
+   "origen": "2.1.153",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.153",
+  "origen": "2.1.147",
+  "sistemas": [],
+  "inicio": "Fixed stateful MCP servers without the optional GET SSE stream reconnect-looping on `tools",
+  "primeraVersion": {
+   "origen": "2.1.147",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.153",
+  "origen": null,
+  "sistemas": [],
+  "inicio": "Fixed a regression where a custom API gateway could receive the user's Anthropic OAuth cre",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.148",
+  "origen": "2.1.147",
+  "sistemas": [],
+  "inicio": "Fixed the Bash tool returning exit code 127 on every command for some users (a regression ",
+  "primeraVersion": {
+   "origen": "2.1.147",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.144",
+  "origen": "2.1.143",
+  "sistemas": [
+   "macos"
+  ],
+  "inicio": "Fixed macOS background sessions crashing with \"exit 1 before init\" when the project lives ",
+  "primeraVersion": {
+   "origen": "2.1.143",
+   "sistemas": [
+    "macos"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.144",
+  "origen": "2.1.129",
+  "sistemas": [],
+  "inicio": "Fixed Bedrock and Vertex users unable to select \"Opus (1M context)\" from the `/model` pick",
+  "primeraVersion": {
+   "origen": "2.1.129",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.144",
+  "origen": "2.1.141",
+  "sistemas": [],
+  "inicio": "Fixed Skill tool failing with permission error in headless mode (regression in v2.1.141)",
+  "primeraVersion": {
+   "origen": "2.1.141",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.141",
+  "origen": "2.1.136",
+  "sistemas": [],
+  "inicio": "Fixed markdown tables with cell wrapping falling back to the vertical key-value layout ins",
+  "primeraVersion": {
+   "origen": "2.1.136",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.140",
+  "origen": null,
+  "sistemas": [],
+  "inicio": "Fixed a regression in settings hot-reload where symlinked settings files caused misattribu",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.129",
+  "origen": "2.1.122",
+  "sistemas": [],
+  "inicio": "Fixed agent panel below the prompt being hidden when subagents are running (regression in ",
+  "primeraVersion": {
+   "origen": "2.1.122",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.120",
+  "origen": "2.1.105",
+  "sistemas": [],
+  "inicio": "Fixed pressing Esc during a stdio MCP tool call closing the entire server connection (regr",
+  "primeraVersion": {
+   "origen": "2.1.105",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.110",
+  "origen": "2.1.105",
+  "sistemas": [],
+  "inicio": "Fixed stdio MCP servers that print stray non-JSON lines to stdout being disconnected on th",
+  "primeraVersion": {
+   "origen": "2.1.105",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.108",
+  "origen": "2.1.105",
+  "sistemas": [],
+  "inicio": "Fixed paste not working in the `/login` code prompt (regression in 2.1.105)",
+  "primeraVersion": {
+   "origen": "2.1.105",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.105",
+  "origen": "2.1.100",
+  "sistemas": [],
+  "inicio": "Fixed alt+enter not inserting a newline in terminals using ESC-prefix alt encoding, and Ct",
+  "primeraVersion": {
+   "origen": "2.1.100",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.96",
+  "origen": "2.1.94",
+  "sistemas": [],
+  "inicio": "Fixed Bedrock requests failing with `403 \"Authorization header is missing\"` when using `AW",
+  "primeraVersion": {
+   "origen": "2.1.94",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.90",
+  "origen": "2.1.69",
+  "sistemas": [],
+  "inicio": "Fixed `--resume` causing a full prompt-cache miss on the first request for users with defe",
+  "primeraVersion": {
+   "origen": "2.1.69",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.86",
+  "origen": "2.1.83",
+  "sistemas": [
+   "linux",
+   "macos"
+  ],
+  "inicio": "Fixed official marketplace plugin scripts failing with \"Permission denied\" on macOS/Linux ",
+  "primeraVersion": {
+   "origen": "2.1.83",
+   "sistemas": [
+    "linux",
+    "macos"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.86",
+  "origen": null,
+  "sistemas": [],
+  "inicio": "Fixed a regression where pressing Enter after clicking could leave the transcript blank un",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.83",
+  "origen": null,
+  "sistemas": [],
+  "inicio": "Fixed a startup regression where Claude Code would wait ~3s for claude.ai MCP config fetch",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.81",
+  "origen": "2.1.78",
+  "sistemas": [
+   "windows"
+  ],
+  "inicio": "[VSCode] Fixed Windows PATH inheritance for Bash tool when using Git Bash (regression in v",
+  "primeraVersion": {
+   "origen": "2.1.78",
+   "sistemas": [
+    "windows"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.70",
+  "origen": null,
+  "sistemas": [],
+  "inicio": "Fixed a performance regression in the `AskUserQuestion` preview dialog that re-ran markdow",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.69",
+  "origen": null,
+  "sistemas": [
+   "macos"
+  ],
+  "inicio": "Fixed UI frame drops on macOS when using MCP servers with OAuth (regression from 2.1.x)",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": [
+    "macos"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.69",
+  "origen": "2.1.63",
+  "sistemas": [],
+  "inicio": "[VSCode] Fixed RTL text (Arabic, Hebrew, Persian) rendering reversed in the chat panel (re",
+  "primeraVersion": {
+   "origen": "2.1.63",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.62",
+  "origen": null,
+  "sistemas": [],
+  "inicio": "Fixed prompt suggestion cache regression that reduced cache hit rates",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.50",
+  "origen": null,
+  "sistemas": [],
+  "inicio": "Fixed prompt suggestion cache regression that reduced cache hit rates",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.49",
+  "origen": null,
+  "sistemas": [],
+  "inicio": "Fixed prompt suggestion cache regression that reduced cache hit rates.",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.38",
+  "origen": "2.1.37",
+  "sistemas": [],
+  "inicio": "Fixed VS Code terminal scroll-to-top regression introduced in 2.1.37",
+  "primeraVersion": {
+   "origen": "2.1.37",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.1.30",
+  "origen": null,
+  "sistemas": [
+   "windows"
+  ],
+  "inicio": "Fixed a regression where Windows users with a `.bashrc` file could not run bash commands",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": [
+    "windows"
+   ]
+  }
+ },
+ {
+  "arreglo": "2.1.14",
+  "origen": null,
+  "sistemas": [],
+  "inicio": "Fixed a regression where the context window blocking limit was calculated too aggressively",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.0.51",
+  "origen": null,
+  "sistemas": [],
+  "inicio": "Fixed performance regression",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "2.0.9",
+  "origen": null,
+  "sistemas": [],
+  "inicio": "Fix regression where bash backgrounding stopped working",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "1.0.48",
+  "origen": "1.0.45",
+  "sistemas": [],
+  "inicio": "Fixed a bug in v1.0.45 where the app would sometimes freeze on launch",
+  "primeraVersion": {
+   "origen": "1.0.45",
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "1.0.8",
+  "origen": null,
+  "sistemas": [],
+  "inicio": "Fixed a regression where search tools unnecessarily asked for permissions",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": []
+  }
+ },
+ {
+  "arreglo": "0.2.108",
+  "origen": null,
+  "sistemas": [],
+  "inicio": "Fixed a regression in /cost reporting",
+  "primeraVersion": {
+   "origen": null,
+   "sistemas": []
+  }
+ }
+]
